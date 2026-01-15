@@ -66,6 +66,8 @@ public class Juegos extends AppCompatActivity {
     }
 
     public void RelacionaPalabras(View view) {
+        Intent intent = new Intent(this, RelacionaPalabra.class);
+        startActivity(intent);
     }
 
     public void VerdaderoFalso(View view) {

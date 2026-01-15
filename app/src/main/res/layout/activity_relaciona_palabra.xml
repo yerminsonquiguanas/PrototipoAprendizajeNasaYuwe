@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".RelacionaPalabra">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="45dp">
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Relaciona las palabras"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolVocales"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+    </RelativeLayout>
+
+    <!-- Botón de Reiniciar -->
+    <Button
+        android:id="@+id/btnReiniciar"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="0dp"
+        android:text="Reiniciar Juego"
+        android:background="@color/md_indigo_A700"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!--Juego -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:layout_margin="10dp"
+        android:background="#3E2196F3">
+
+        <!-- NASA YUWE - ScrollView agregado -->
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button android:id="@+id/btnNy1" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy2" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy3" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy4" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy5" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy6" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy7" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy8" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy9" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnNy10" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- ESPAÑOL - ScrollView agregado -->
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button android:id="@+id/btnEs1" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs2" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs3" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs4" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs5" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs6" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs7" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs8" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs9" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+                <Button android:id="@+id/btnEs10" style="@style/WordButton"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="40dp"
+                    android:textSize="18sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>
