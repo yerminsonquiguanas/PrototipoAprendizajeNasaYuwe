@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".Cuentos">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Cuentos"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="Vomenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCuento1"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="130dp"
+            android:background="@color/md_blue_800"
+            android:onClick="VCuento1"
+            android:text="El caballo y el gallinazo"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonCuento2"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="130dp"
+            android:background="@color/md_deep_purple_A100"
+            android:onClick="VCuento2"
+            android:text="El tigre y el conejo"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonCuento3"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="200dp"
+            android:background="@color/md_pink_A400"
+            android:onClick="VCuento3"
+            android:text="El lobo y el guatin"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonCuento4"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="200dp"
+            android:background="@color/md_amber_50"
+            android:onClick="VCuento4"
+            android:text="El mojano"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+    </RelativeLayout>
+</LinearLayout>

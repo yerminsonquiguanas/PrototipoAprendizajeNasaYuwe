@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background2"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NASA YUWE PIYAKA"
+        android:gravity="center"
+        android:textColor="@color/md_brown_900"
+        android:textStyle="bold"
+        android:textSize="28dp"
+        android:layout_marginTop="10dp"
+        android:shadowColor="@color/md_brown_600"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="5.5"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="310dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/logopiya" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="95dp"
+            android:gravity="center"
+            android:shadowColor="@color/black"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Aprende el Nasa Yuwe con nosotros"
+            android:textColor="@color/md_cyan_600"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="140dp"
+            android:gravity="center"
+            android:shadowColor="#000000"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="5.5"
+            android:text="¡Abrazando nuestras raíces, fortaleciendo nuestra
+             cultura!"
+            android:textColor="@color/md_cyan_600"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="230dp"
+            android:background="@color/md_orange_500"
+            android:onClick="Iniciarsesion"
+            android:text="Continuar"
+            android:textColor="@color/white"
+            android:textSize="19dp" />
+
+
+
+    </RelativeLayout>
+</LinearLayout>

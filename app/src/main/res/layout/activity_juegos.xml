@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".Juegos">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Juegos"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVolver"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+
+        <Button
+            android:id="@+id/buttonSLetras"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="130dp"
+            android:background="@color/md_blue_800"
+            android:onClick="SopaLetras"
+            android:text="Sopa de letras"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonAnimales"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="130dp"
+            android:background="@color/md_deep_purple_A100"
+            android:onClick="Animales"
+            android:text="Los animales"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonRPalabras"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="220dp"
+            android:background="@color/md_orange_300"
+            android:onClick="RelacionaPalabras"
+            android:text="Relaciona Palabras"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVerdaderofalso"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="220dp"
+            android:background="@android:color/holo_red_light"
+            android:onClick="VerdaderoFalso"
+            android:text="Verdadero o Falso"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+    </RelativeLayout>
+</LinearLayout>

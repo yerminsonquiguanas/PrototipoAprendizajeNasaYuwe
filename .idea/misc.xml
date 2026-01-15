@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/celda_sopa.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout-land/activity_main.xml" value="0.264" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_alfabeto.xml" value="0.152" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_juegos.xml" value="0.264" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_main.xml" value="0.1" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_plantas.xml" value="0.152" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_productos.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_sopa_letra.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_aspiradas.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_interruptas.xml" value="0.2" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_largas.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_nalargadas.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_nasales.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_naspiradas.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_ninterruptas.xml" value="0.2359375" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_sencillas.xml" value="0.264" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout-land/activity_main.xml" value="0.22" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_alfabeto.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_animales.xml" value="0.25" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_colores.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_cuentos.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_inicio_presentacion.xml" value="0.22" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_inicio_sesion.xml" value="0.2212962962962963" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_juegos.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_main.xml" value="0.16" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_menu_principal.xml" value="0.2212962962962963" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_plantas.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_productos.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_registro.xml" value="0.2212962962962963" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_saludos.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_settings.xml" value="0.2212962962962963" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_vocales.xml" value="0.22153846153846155" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_vocales_nalargadas.xml" value="0.25" />
+        <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_vocales_sencillas.xml" value="0.33" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

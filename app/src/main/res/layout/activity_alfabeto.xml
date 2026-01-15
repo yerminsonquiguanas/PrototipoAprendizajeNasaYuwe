@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".Alfabeto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="El alfabeto"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolVocales"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonAlfabeto"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_brown_500"
+            android:onClick="VAlfabeto"
+            android:text="ver alfabeto"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonEjemplos"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_amber_600"
+            android:onClick="AEjemplos"
+            android:text="Ejemplos"
+            android:textStyle="bold" />
+    </RelativeLayout>
+</LinearLayout>

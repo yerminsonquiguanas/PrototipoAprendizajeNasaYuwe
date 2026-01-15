@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".Plantas">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Nombre de arboles"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolVocales"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonArbol1"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol1"
+            android:text="Roble"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol2"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol2"
+            android:text="Pino"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol3"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol3"
+            android:text="galvis"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol4"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="540dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol4"
+            android:text="Tiñadero"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol5"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol5"
+            android:text="Cedro"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol6"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol6"
+            android:text="Salvia"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol7"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol7"
+            android:text="Eucalipto"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol8"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="540dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol8"
+            android:text="Pacunga"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol9"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol9"
+            android:text="Guadgua"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol10"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol10"
+            android:text="Aguacate"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol11"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol11"
+            android:text="Caña brava"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonArbol12"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="540dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="Arbol12"
+            android:text="Carrizo"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NASA YUWE PIYAKA"
+        android:gravity="center"
+        android:textColor="@color/md_orange_300"
+        android:textStyle="bold"
+        android:textSize="28dp"
+        android:layout_marginTop="15dp"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="110dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="280dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginRight="40dp"
+            android:background="@drawable/logopiya"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="160dp"
+            android:gravity="center"
+            android:text="Aprende el Nasa Yuwe con nosotros"
+            android:textColor="@color/purple_500"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/purple_500"
+            android:textStyle="bold"
+            android:text="¡Abrazando nuestras raices, fortaleciendo nuestra cultura!"
+            android:textSize="28dp"
+            android:layout_marginTop="200dp"
+            />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="95dp"
+            android:layout_marginTop="290dp"
+            android:background="@color/md_green_400"
+            android:onClick="Iniciarsesion"
+            android:text="Iniciar sesión"
+            android:textColor="@color/white"
+            android:textSize="19dp"
+             />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="375dp"
+            android:layout_marginTop="290dp"
+            android:background="@color/md_green_400"
+            android:onClick="registrarse"
+            android:text="registrarse"
+            android:textColor="@color/white"
+            android:textSize="19dp"
+             />
+
+    </RelativeLayout>
+</LinearLayout>

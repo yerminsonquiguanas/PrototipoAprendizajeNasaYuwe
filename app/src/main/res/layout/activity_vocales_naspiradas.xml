@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".VocalesNaspiradas">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Nasales Aspiradas"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolVocales"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonvocala"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_pink_100"
+            android:onClick="Vocal_a"
+            android:text="äh"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVocale"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_pink_A700"
+            android:onClick="Vocal_e"
+            android:text="ëh"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVocali"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_amber_600"
+            android:onClick="Vocal_i"
+            android:text="ïh"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVocalo"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="540dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_blue_400"
+            android:onClick="Vocal_o"
+            android:text="üh"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttona1"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocala1"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttone1"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocale1"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttoni1"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocali1"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttono1"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="540dp"
+            android:layout_marginTop="160dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocal1o"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttona2"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocala2"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttone2"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocale2"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttoni2"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocali2"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttono2"
+            android:layout_width="130dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="540dp"
+            android:layout_marginTop="260dp"
+            android:background="@color/md_amber_100"
+            android:onClick="Vocalo2"
+            android:text=""
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+</LinearLayout>

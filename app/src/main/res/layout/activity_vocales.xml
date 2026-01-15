@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".Vocales">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tuTextViewId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Las vocales"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolVocales"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVsencinllas"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_brown_500"
+            android:onClick="VSencillas"
+            android:text="Vocales sencillas"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonValargadas"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="60dp"
+            android:background="@color/md_amber_600"
+            android:onClick="Valargadas"
+            android:text="Vocales largas"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVnasales"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="130dp"
+            android:background="@color/md_blue_800"
+            android:onClick="Vnalargadas"
+            android:text="Vocales nasales alargadas"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVNasales"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="130dp"
+            android:background="@color/md_deep_purple_A100"
+            android:onClick="VNasales"
+            android:text="Vocales nasales"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVNinterruptas"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="200dp"
+            android:background="@color/md_pink_A400"
+            android:onClick="VNinterruptas"
+            android:text="Vocales nasales interruptas"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVInterruptas"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="200dp"
+            android:background="@color/md_amber_50"
+            android:onClick="VInterruptas"
+            android:text="Vocales interruptas"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonNNaspiradas"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="60dp"
+            android:layout_marginTop="270dp"
+            android:background="@color/md_blue_400"
+            android:onClick="VNaspiradas"
+            android:text="Vocales nasales aspiradas"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonVAspiradas"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="380dp"
+            android:layout_marginTop="270dp"
+            android:background="@color/md_light_green_A400"
+            android:onClick="VAspiradas"
+            android:text="Vocales aspiradas"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+</LinearLayout>

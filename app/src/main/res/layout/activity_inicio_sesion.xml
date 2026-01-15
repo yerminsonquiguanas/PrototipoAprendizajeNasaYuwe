@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background2"
+    tools:context=".InicioSesion">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NASA YUWE PIYAKA"
+        android:gravity="center"
+        android:textColor="@color/md_brown_900"
+        android:textStyle="bold"
+        android:textSize="28dp"
+        android:layout_marginTop="10dp"
+        android:shadowColor="@color/md_brown_600"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="5.5"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="95dp"
+            android:layout_marginTop="230dp"
+            android:background="@color/md_orange_500"
+            android:onClick="IniciarSesion"
+            android:text="Ingresar"
+            android:textColor="@color/white"
+            android:textSize="19dp" />
+
+        <Button
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="375dp"
+            android:layout_marginTop="230dp"
+            android:background="@color/md_orange_500"
+            android:onClick="registrarse"
+            android:text="registrarse"
+            android:textColor="@color/white"
+            android:textSize="19dp" />
+
+        <EditText
+            android:id="@+id/editTextUser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="50dp"
+            android:layout_marginRight="30dp"
+            android:ems="20"
+            android:hint="Ingresa tu nombre de usuario"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editTextPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="160dp"
+            android:layout_marginRight="30dp"
+            android:ems="20"
+            android:inputType="textPassword"
+            android:hint="Ingresa tu contraseña"/>
+
+    </RelativeLayout>
+</LinearLayout>
