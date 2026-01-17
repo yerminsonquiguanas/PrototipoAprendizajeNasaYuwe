@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".JuegoAnimales">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <TextView
+            android:id="@+id/textViewTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Los Animales"
+            android:textColor="@color/md_amber_400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/back"
+            android:onClick="VolMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonVolver"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/casa"
+            android:onClick="VMenu"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/exit"
+            android:onClick="Cerrar"
+            android:text="" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <!-- Imagen del animal - se cargará dinámicamente -->
+        <ImageView
+            android:id="@+id/imageViewAnimal"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:contentDescription="Animal"
+            android:layout_marginBottom="20dp"
+            android:scaleType="fitCenter"/>
+
+        <!-- Contenedor para las opciones de respuesta -->
+        <LinearLayout
+            android:id="@+id/layoutOpciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="8dp">
+
+            <!-- Los textos se establecerán dinámicamente desde Java -->
+            <Button
+                android:id="@+id/btnOpcion1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="18sp"
+                android:layout_margin="4dp"
+                android:minHeight="48dp"/>
+
+            <Button
+                android:id="@+id/btnOpcion2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="18sp"
+                android:layout_margin="4dp"
+                android:minHeight="48dp"/>
+
+            <Button
+                android:id="@+id/btnOpcion3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="18sp"
+                android:layout_margin="4dp"
+                android:minHeight="48dp"/>
+        </LinearLayout>
+
+        <!-- Opcional: TextView para mostrar feedback (correcto/incorrecto) -->
+        <TextView
+            android:id="@+id/textViewResultado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:visibility="gone"/>
+
+        <!-- Opcional: TextView para mostrar puntuación -->
+        <TextView
+            android:id="@+id/textViewPuntuacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="18sp"
+            android:visibility="gone"/>
+    </LinearLayout>
+</LinearLayout>

@@ -19,8 +19,7 @@ public class RelacionaPalabra extends AppCompatActivity {
     Button[] nasaBtns, espBtns;
     Button nasaSeleccionado, espSeleccionado;
     HashMap<String, String> parejas = new HashMap<>();
-    ArrayList<String> todasPalabrasNasa = new ArrayList<>();
-    ArrayList<String> todasPalabrasEsp = new ArrayList<>();
+    HashMap<String, String> todasParejas = new HashMap<>();
     ArrayList<String> palabrasNasaActuales = new ArrayList<>();
     ArrayList<String> palabrasEspActuales = new ArrayList<>();
     Button btnReiniciar;
@@ -53,7 +52,6 @@ public class RelacionaPalabra extends AppCompatActivity {
         };
 
         // Definir todas las parejas posibles CORRECTAS
-        HashMap<String, String> todasParejas = new HashMap<>();
         todasParejas.put("Yuwe", "Lengua");
         todasParejas.put("Yat", "Casa");
         todasParejas.put("Sek", "Sol");
@@ -63,16 +61,12 @@ public class RelacionaPalabra extends AppCompatActivity {
         todasParejas.put("Kwe'sx", "Nosotros");
         todasParejas.put("Ipx", "Fuego");
         todasParejas.put("Misx", "Gato");
-        todasParejas.put("The", "Abuelo");
-        todasParejas.put("Wejxa", "Viento");
+        todasParejas.put("Talul", "Abuelo");
+        todasParejas.put("Malula", "Abuela");
         todasParejas.put("Kiwe", "Tierra");
         todasParejas.put("Nuus", "Lluvia");
         todasParejas.put("A'", "Estrella");
         todasParejas.put("A'te", "Luna");
-
-        // Separar en listas
-        todasPalabrasNasa.addAll(todasParejas.keySet());
-        todasPalabrasEsp.addAll(todasParejas.values());
 
         iniciarJuego();
     }
@@ -125,59 +119,76 @@ public class RelacionaPalabra extends AppCompatActivity {
         resetearBotones();
         nasaSeleccionado = null;
         espSeleccionado = null;
+        parejas.clear();
+        palabrasNasaActuales.clear();
+        palabrasEspActuales.clear();
 
         // Seleccionar palabras aleatorias para esta ronda
         seleccionarPalabrasAleatorias();
 
-        // Crear parejas correctas para esta ronda (las originales)
-        parejas.clear();
-        parejas.put("Yuwe", "Lengua");
-        parejas.put("Yat", "Casa");
-        parejas.put("Sek", "Sol");
-        parejas.put("Yu'", "Agua");
-        parejas.put("Tata", "Padre");
-        parejas.put("Uma", "Madre");
-        parejas.put("Kwe'sx", "Nosotros");
-        parejas.put("Ipx", "Fuego");
-        parejas.put("Misx", "Gato");
-        parejas.put("Talul", "Abuelo");
-        parejas.put("Wejxa", "Viento");
-        parejas.put("Kiwe", "Tierra");
-        parejas.put("Nuus", "Lluvia");
-        parejas.put("A'", "Estrella");
-        parejas.put("A'te", "Luna");
+        // Asignar las palabras seleccionadas a los botones en orden aleatorio
+        asignarPalabrasABotones();
 
-        // Mezclar las listas para mostrarlas desordenadas
-        ArrayList<String> nasaMostrar = new ArrayList<>(palabrasNasaActuales);
-        ArrayList<String> espMostrar = new ArrayList<>(palabrasEspActuales);
-        Collections.shuffle(nasaMostrar);
-        Collections.shuffle(espMostrar);
+        // Configurar listeners para todos los botones
+        configurarListeners();
+    }
 
-        // Asignar texto a botones
-        for (int i = 0; i < totalPalabras; i++) {
-            if (i < nasaMostrar.size()) {
-                nasaBtns[i].setText(nasaMostrar.get(i));
-                nasaBtns[i].setVisibility(View.VISIBLE);
-                nasaBtns[i].setBackgroundColor(getResources().getColor(R.color.md_blue_500));
-            } else {
-                nasaBtns[i].setVisibility(View.GONE);
-            }
+    private void seleccionarPalabrasAleatorias() {
+        // Crear lista de todas las palabras NASA disponibles
+        ArrayList<String> todasNasa = new ArrayList<>(todasParejas.keySet());
 
-            if (i < espMostrar.size()) {
-                espBtns[i].setText(espMostrar.get(i));
-                espBtns[i].setVisibility(View.VISIBLE);
-                espBtns[i].setBackgroundColor(getResources().getColor(R.color.md_purple_500));
-            } else {
-                espBtns[i].setVisibility(View.GONE);
-            }
+        // Mezclar la lista de palabras NASA
+        Collections.shuffle(todasNasa);
 
-            // Configurar listeners para botones NASA
+        // Tomar las primeras 'totalPalabras' palabras NASA o el máximo disponible
+        int palabrasASeleccionar = Math.min(totalPalabras, todasNasa.size());
+
+        for (int i = 0; i < palabrasASeleccionar; i++) {
+            String palabraNasa = todasNasa.get(i);
+            String palabraEsp = todasParejas.get(palabraNasa);
+
+            palabrasNasaActuales.add(palabraNasa);
+            palabrasEspActuales.add(palabraEsp);
+            parejas.put(palabraNasa, palabraEsp); // Guardar la pareja correcta
+        }
+
+        // Mezclar las palabras Español para que no estén en el mismo orden
+        Collections.shuffle(palabrasEspActuales);
+    }
+
+    private void asignarPalabrasABotones() {
+        // Ocultar todos los botones primero
+        for (int i = 0; i < nasaBtns.length; i++) {
+            nasaBtns[i].setVisibility(View.GONE);
+            espBtns[i].setVisibility(View.GONE);
+        }
+
+        // Asignar palabras NASA a botones
+        for (int i = 0; i < palabrasNasaActuales.size(); i++) {
+            nasaBtns[i].setText(palabrasNasaActuales.get(i));
+            nasaBtns[i].setVisibility(View.VISIBLE);
+            nasaBtns[i].setBackgroundColor(getResources().getColor(android.R.color.holo_blue_bright));
+        }
+
+        // Asignar palabras Español a botones
+        for (int i = 0; i < palabrasEspActuales.size(); i++) {
+            espBtns[i].setText(palabrasEspActuales.get(i));
+            espBtns[i].setVisibility(View.VISIBLE);
+            espBtns[i].setBackgroundColor(getResources().getColor(android.R.color.holo_orange_light));
+        }
+    }
+
+    private void configurarListeners() {
+        // Configurar listeners para botones NASA
+        for (int i = 0; i < palabrasNasaActuales.size(); i++) {
+            final int index = i;
             nasaBtns[i].setOnClickListener(v -> {
                 // Deseleccionar cualquier botón NASA previo
                 if (nasaSeleccionado != null && nasaSeleccionado != v) {
-                    nasaSeleccionado.setBackgroundColor(getResources().getColor(R.color.md_blue_500));
+                    nasaSeleccionado.setBackgroundColor(getResources().getColor(android.R.color.holo_blue_bright));
                 }
 
+                // Seleccionar el botón actual
                 nasaSeleccionado = (Button) v;
                 nasaSeleccionado.setBackgroundColor(Color.parseColor("#4CAF50")); // Verde para selección
 
@@ -186,14 +197,18 @@ public class RelacionaPalabra extends AppCompatActivity {
                     validarRelacion();
                 }
             });
+        }
 
-            // Configurar listeners para botones Español
+        // Configurar listeners para botones Español
+        for (int i = 0; i < palabrasEspActuales.size(); i++) {
+            final int index = i;
             espBtns[i].setOnClickListener(v -> {
                 // Deseleccionar cualquier botón Español previo
                 if (espSeleccionado != null && espSeleccionado != v) {
-                    espSeleccionado.setBackgroundColor(getResources().getColor(R.color.md_purple_500));
+                    espSeleccionado.setBackgroundColor(getResources().getColor(android.R.color.holo_orange_light));
                 }
 
+                // Seleccionar el botón actual
                 espSeleccionado = (Button) v;
                 espSeleccionado.setBackgroundColor(Color.parseColor("#FF9800")); // Naranja para selección
 
@@ -202,26 +217,6 @@ public class RelacionaPalabra extends AppCompatActivity {
                     validarRelacion();
                 }
             });
-        }
-    }
-
-    private void seleccionarPalabrasAleatorias() {
-        palabrasNasaActuales.clear();
-        palabrasEspActuales.clear();
-
-        // Crear copias para no modificar las listas originales
-        ArrayList<String> tempNasa = new ArrayList<>(todasPalabrasNasa);
-        ArrayList<String> tempEsp = new ArrayList<>(todasPalabrasEsp);
-
-        Collections.shuffle(tempNasa);
-        Collections.shuffle(tempEsp);
-
-        // Seleccionar las primeras 'totalPalabras' o el máximo disponible
-        int maxPalabras = Math.min(totalPalabras, Math.min(tempNasa.size(), tempEsp.size()));
-
-        for (int i = 0; i < maxPalabras; i++) {
-            palabrasNasaActuales.add(tempNasa.get(i));
-            palabrasEspActuales.add(tempEsp.get(i));
         }
     }
 
@@ -250,8 +245,8 @@ public class RelacionaPalabra extends AppCompatActivity {
             }
         } else {
             // Incorrecto - Regresar a colores originales
-            nasaSeleccionado.setBackgroundColor(getResources().getColor(R.color.md_blue_500));
-            espSeleccionado.setBackgroundColor(getResources().getColor(R.color.md_purple_500));
+            nasaSeleccionado.setBackgroundColor(getResources().getColor(android.R.color.holo_blue_bright));
+            espSeleccionado.setBackgroundColor(getResources().getColor(android.R.color.holo_orange_light));
             Toast.makeText(this, "✗ Incorrecto, intenta de nuevo", Toast.LENGTH_SHORT).show();
         }
 
@@ -261,8 +256,8 @@ public class RelacionaPalabra extends AppCompatActivity {
     }
 
     private boolean todasParejasEncontradas() {
-        for (Button btn : nasaBtns) {
-            if (btn.isEnabled() && btn.getVisibility() == View.VISIBLE) {
+        for (int i = 0; i < palabrasNasaActuales.size(); i++) {
+            if (nasaBtns[i].isEnabled() && nasaBtns[i].getVisibility() == View.VISIBLE) {
                 return false;
             }
         }
@@ -283,12 +278,12 @@ public class RelacionaPalabra extends AppCompatActivity {
     private void resetearBotones() {
         for (int i = 0; i < nasaBtns.length; i++) {
             nasaBtns[i].setEnabled(true);
-            nasaBtns[i].setBackgroundColor(getResources().getColor(R.color.md_blue_500));
-            nasaBtns[i].setVisibility(View.VISIBLE);
+            nasaBtns[i].setBackgroundColor(getResources().getColor(android.R.color.holo_blue_bright));
+            nasaBtns[i].setVisibility(View.GONE); // Ocultar todos inicialmente
 
             espBtns[i].setEnabled(true);
-            espBtns[i].setBackgroundColor(getResources().getColor(R.color.md_purple_500));
-            espBtns[i].setVisibility(View.VISIBLE);
+            espBtns[i].setBackgroundColor(getResources().getColor(android.R.color.holo_orange_light));
+            espBtns[i].setVisibility(View.GONE); // Ocultar todos inicialmente
         }
     }
 }

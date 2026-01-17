@@ -43,7 +43,7 @@ public class MenuPrincipal extends AppCompatActivity {
     }
 
     public void Salir(View view) {
-        Intent intent = new Intent(this, InicioSesion.class);
+        Intent intent = new Intent(this, InicioPresentacion.class);
         startActivity(intent);
     }
 

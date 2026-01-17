@@ -11,7 +11,8 @@
 
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="45dp">
+        android:layout_height="55dp">
+
         <TextView
             android:id="@+id/tuTextViewId"
             android:layout_width="wrap_content"
@@ -23,7 +24,7 @@
             android:shadowDy="1"
             android:shadowRadius="5.5"
             android:text="Relaciona las palabras"
-            android:textColor="@color/md_amber_400"
+            android:textColor="@android:color/holo_green_light"
             android:textSize="28dp"
             android:textStyle="bold" />
 
@@ -57,21 +58,22 @@
             android:onClick="Cerrar"
             android:text="" />
 
-    </RelativeLayout>
+        <!-- Botón de Reiniciar -->
+        <Button
+            android:id="@+id/btnReiniciar"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="0dp"
+            android:text="Reiniciar"
+            android:background="@android:color/holo_orange_dark"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginStart="640dp"/>
 
-    <!-- Botón de Reiniciar -->
-    <Button
-        android:id="@+id/btnReiniciar"
-        android:layout_width="120dp"
-        android:layout_height="40dp"
-        android:layout_gravity="center"
-        android:layout_marginTop="0dp"
-        android:layout_marginBottom="0dp"
-        android:text="Reiniciar Juego"
-        android:background="@color/md_indigo_A700"
-        android:textColor="@color/white"
-        android:textSize="16sp"
-        android:textStyle="bold" />
+    </RelativeLayout>
 
     <!--Juego -->
     <LinearLayout
@@ -81,7 +83,7 @@
         android:orientation="horizontal"
         android:padding="10dp"
         android:layout_margin="10dp"
-        android:background="#3E2196F3">
+        android:background="#192196F3">
 
         <!-- NASA YUWE - ScrollView agregado -->
         <ScrollView
