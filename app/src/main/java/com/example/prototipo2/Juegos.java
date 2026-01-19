@@ -63,6 +63,8 @@ public class Juegos extends AppCompatActivity {
     }
 
     public void Animales(View view) {
+        Intent intent = new Intent(this, JuegoAnimales.class);
+        startActivity(intent);
     }
 
     public void RelacionaPalabras(View view) {
