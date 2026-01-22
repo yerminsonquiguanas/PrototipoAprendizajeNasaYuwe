@@ -14,10 +14,18 @@
         android:theme="@style/Theme.Prototipo2"
         tools:targetApi="31">
         <activity
-            android:name=".JuegoAnimales"
-            android:exported="true"
+            android:name=".Usuario"
+            android:exported="false" />
+        <activity
+            android:name=".VerdaderoFalso"
             android:configChanges="orientation|screenSize|keyboardHidden"
-            android:screenOrientation="sensorLandscape"/>
+            android:exported="true"
+            android:screenOrientation="sensorLandscape" />
+        <activity
+            android:name=".JuegoAnimales"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="true"
+            android:screenOrientation="sensorLandscape" />
         <activity
             android:name=".RelacionaPalabra"
             android:configChanges="orientation|screenSize|keyboardHidden"

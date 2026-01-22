@@ -73,5 +73,7 @@ public class Juegos extends AppCompatActivity {
     }
 
     public void VerdaderoFalso(View view) {
+        Intent intent = new Intent(this, VerdaderoFalso.class);
+        startActivity(intent);
     }
 }

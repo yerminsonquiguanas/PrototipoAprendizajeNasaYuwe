@@ -2,6 +2,7 @@ package com.example.prototipo2;
 
 import android.content.Intent;
 import android.content.res.Configuration;
+import android.media.MediaPlayer;
 import android.os.Bundle;
 import android.os.Handler;
 import android.support.v7.app.AppCompatActivity;
@@ -10,10 +11,17 @@ import android.widget.TextView;
 
 public class InicioPresentacion extends AppCompatActivity {
 
+    private MediaPlayer mediaPlayer; // Declara MediaPlayer
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_inicio_presentacion);
+
+        // Inicializar MediaPlayer con el archivo de audio
+        mediaPlayer = MediaPlayer.create(this, R.raw.rondapresentacion);
+        mediaPlayer.setLooping(true); // Para que se repita continuamente
+        mediaPlayer.start(); // Iniciar la reproducción
 
         // Obtén el TextView por su ID
         TextView textView = findViewById(R.id.tuTextViewId);
@@ -36,6 +44,34 @@ public class InicioPresentacion extends AppCompatActivity {
                 }
             }
         }, 150);
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        // Pausar la música cuando la actividad no está en primer plano
+        if (mediaPlayer != null && mediaPlayer.isPlaying()) {
+            mediaPlayer.pause();
+        }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // Reanudar la música cuando la actividad vuelve a primer plano
+        if (mediaPlayer != null) {
+            mediaPlayer.start();
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        // Liberar recursos de MediaPlayer cuando la actividad se destruye
+        if (mediaPlayer != null) {
+            mediaPlayer.release();
+            mediaPlayer = null;
+        }
     }
 
     @Override
@@ -74,5 +110,9 @@ public class InicioPresentacion extends AppCompatActivity {
     public void Iramenu(View view) {
         Intent intent = new Intent(this, MenuPrincipal.class);
         startActivity(intent);
+    }
+
+    public void Irausuario(View view) {
+        // Tu código para ir a usuario
     }
 }
