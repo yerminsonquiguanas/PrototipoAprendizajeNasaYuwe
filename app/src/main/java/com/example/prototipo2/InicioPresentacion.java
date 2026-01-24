@@ -113,6 +113,12 @@ public class InicioPresentacion extends AppCompatActivity {
     }
 
     public void Irausuario(View view) {
-        // Tu código para ir a usuario
+        Intent intent = new Intent(this, Usuario.class);
+        startActivity(intent);
+    }
+
+    public void Irachatbot(View view) {
+        Intent intent = new Intent(this, Chatbot.class);
+        startActivity(intent);
     }
 }

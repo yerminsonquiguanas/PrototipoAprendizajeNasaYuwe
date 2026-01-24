@@ -3,18 +3,26 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/bot_message_bg.xml" value="0.2065" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/celda_sopa.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/ic_launcher_background.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/user_message_bg.xml" value="0.2065" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout-land/activity_main.xml" value="0.264" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_alfabeto.xml" value="0.152" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_chatbot.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_inicio_presentacion.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_inicio_sesion.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_juego_animales.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_juegos.xml" value="0.264" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_main.xml" value="0.1" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_menu_principal.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_plantas.xml" value="0.152" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_productos.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_registro.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_relaciona_palabra.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_sopa_letra.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_usuario.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_verdadero_falso.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_aspiradas.xml" value="0.25" />
@@ -25,6 +33,8 @@
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_naspiradas.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_ninterruptas.xml" value="0.2359375" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_sencillas.xml" value="0.264" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/item_chat_message.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/user_message_bg.xml" value="0.2359375" />
         <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout-land/activity_main.xml" value="0.22" />
         <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_alfabeto.xml" value="0.22153846153846155" />
         <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout/activity_animales.xml" value="0.25" />

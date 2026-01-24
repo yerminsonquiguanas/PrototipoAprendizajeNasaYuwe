@@ -1,9 +1,220 @@
 <?xml version="1.0" encoding="utf-8"?>
-<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/backgroundmain"
     tools:context=".Usuario">
 
-</android.support.constraint.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ================= ENCABEZADO ================= -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:id="@+id/textViewTitulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="8dp"
+                android:shadowColor="@color/md_brown_600"
+                android:shadowDx="1"
+                android:shadowDy="1"
+                android:shadowRadius="5"
+                android:text="Configuración de usuario"
+                android:textColor="@color/md_amber_400"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/buttonSalir"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/back"
+                android:onClick="VolMenu"
+                android:text=""/>
+        </RelativeLayout>
+
+        <!-- ================= INFORMACIÓN DEL USUARIO ================= -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp"
+            android:padding="16dp"
+            android:background="@color/md_black_1000_50"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Información de Cuenta"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/md_amber_400"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Usuario Actual -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Usuario: "
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"/>
+
+                <TextView
+                    android:id="@+id/textViewUsuarioActual"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:textSize="16sp"
+                    android:textColor="@color/md_amber_200"
+                    android:ellipsize="end"
+                    android:singleLine="true"/>
+            </LinearLayout>
+
+            <!-- Contraseña Encriptada -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Contraseña: "
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"/>
+
+                <TextView
+                    android:id="@+id/textViewPasswordEncriptada"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:textSize="16sp"
+                    android:textColor="@color/md_amber_200"
+                    android:ellipsize="end"
+                    android:singleLine="true"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- ================= CAMBIO DE DATOS ================= -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp"
+            android:padding="16dp"
+            android:background="@color/md_black_1000_25"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cambiar Credenciales"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/md_amber_400"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Nuevo Usuario -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nuevo Usuario:"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/editTextNuevoUsuario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Ingrese nuevo nombre de usuario"
+                android:inputType="text"
+                android:textColorHint="@color/md_grey_400"
+                android:textColor="@color/white"
+                android:background="@color/md_black_1000_50"
+                android:padding="12dp"/>
+
+            <!-- Nueva Contraseña -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nueva Contraseña:"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/editTextNuevaPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Ingrese nueva contraseña"
+                android:inputType="textPassword"
+                android:textColorHint="@color/md_grey_400"
+                android:textColor="@color/white"
+                android:background="@color/md_black_1000_50"
+                android:padding="12dp"/>
+
+            <!-- Confirmar Contraseña -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confirmar Contraseña:"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/editTextConfirmarPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:hint="Confirme la nueva contraseña"
+                android:inputType="textPassword"
+                android:textColorHint="@color/md_grey_400"
+                android:textColor="@color/white"
+                android:background="@color/md_black_1000_50"
+                android:padding="12dp"/>
+
+            <!-- Botón Actualizar -->
+            <Button
+                android:id="@+id/buttonActualizar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Actualizar Datos"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@color/md_black_1000_50"
+                android:textColor="@color/white"
+                android:onClick="actualizarDatos"
+                android:padding="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

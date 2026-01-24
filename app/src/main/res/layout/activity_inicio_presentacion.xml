@@ -43,8 +43,8 @@
             android:layout_marginStart="20dp"
             android:layout_marginTop="50dp"
             android:background="@drawable/setting"
-            android:text=""
-            android:onClick="Iraconfig"/>
+            android:onClick="Iraconfig"
+            android:text="" />
 
         <Button
             android:id="@+id/buttonuser"
@@ -54,6 +54,15 @@
             android:layout_marginTop="140dp"
             android:background="@drawable/user1"
             android:onClick="Irausuario" />
+
+        <Button
+            android:id="@+id/buttAI"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="225dp"
+            android:background="@drawable/icon_ia"
+            android:onClick="Irachatbot" />
 
         <Button
             android:id="@+id/buttonstart"
