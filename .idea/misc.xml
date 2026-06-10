@@ -5,34 +5,58 @@
       <map>
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.2065" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/bot_message_bg.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/boton_cuadro.xml" value="0.237" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/celda_sopa.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/circulo_color.xml" value="0.248" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/circulo_planta.xml" value="0.166" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/ic_launcher_background.xml" value="0.2065" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/rombo_producto.xml" value="0.117" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/drawable/user_message_bg.xml" value="0.2065" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout-land/activity_main.xml" value="0.264" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_alfabeto.xml" value="0.152" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_chatbot.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout-land/activity_numeros.xml" value="0.21164021164021163" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_acercade.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_alfabeto.xml" value="0.4" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_alfabeto_ejemplo.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_animales.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_chatbot.xml" value="0.264" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_colores.xml" value="0.4" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_cuento_cuatro.xml" value="0.536" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_cuento_dos.xml" value="0.536" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_cuento_tres.xml" value="0.536" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_cuento_uno.xml" value="0.536" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_cuentos.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_inicio_presentacion.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_inicio_sesion.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_juego_animales.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_juegos.xml" value="0.264" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_main.xml" value="0.1" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_menu_principal.xml" value="0.25" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_plantas.xml" value="0.152" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_productos.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_menu_principal.xml" value="0.20050125313283207" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_meses.xml" value="0.264" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_numeros.xml" value="0.176" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_plantas.xml" value="0.176" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_productos.xml" value="0.2" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_registro.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_relaciona_palabra.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_saludos.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_saludos_hombre.xml" value="0.2359375" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_saludos_mujeres.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_saludos_publico.xml" value="0.2359375" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_settings.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_sopa_letra.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_tiempos.xml" value="0.264" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_usuario.xml" value="0.25" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_veralfabeto.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_verdadero_falso.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_aspiradas.xml" value="0.25" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_interruptas.xml" value="0.2" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_interruptas.xml" value="0.264" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_largas.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_nalargadas.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_nasales.xml" value="0.25" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_naspiradas.xml" value="0.25" />
-        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_ninterruptas.xml" value="0.2359375" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_naspiradas.xml" value="0.2" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_ninterruptas.xml" value="0.2" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/activity_vocales_sencillas.xml" value="0.264" />
+        <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/circulo_color.xml" value="0.2359375" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/item_chat_message.xml" value="0.25" />
         <entry key="..\:/IngSistemas/ProyectoGrado/Desarrollo/Prototipo2/app/src/main/res/layout/user_message_bg.xml" value="0.2359375" />
         <entry key="..\:/Ingenieria Sistemas/SVIII/Proyecto Empresarial/Prototipo2/app/src/main/res/layout-land/activity_main.xml" value="0.22" />

@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,9 +7,11 @@
     android:background="@drawable/backgroundmain"
     tools:context=".Alfabeto">
 
+    <!-- Cabecera con título y botones -->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp">
 
         <TextView
             android:id="@+id/tuTextViewId"
@@ -57,27 +57,742 @@
             android:background="@drawable/exit"
             android:onClick="Cerrar"
             android:text="" />
-
-        <Button
-            android:id="@+id/buttonAlfabeto"
-            android:layout_width="280dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_brown_500"
-            android:onClick="VAlfabeto"
-            android:text="ver alfabeto"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonEjemplos"
-            android:layout_width="280dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_amber_600"
-            android:onClick="AEjemplos"
-            android:text="Ejemplos"
-            android:textStyle="bold" />
     </RelativeLayout>
+
+    <!-- Contenedor desplazable con Grid de letras -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Sección: Consonantes Básicas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Consonantes Básicas"
+                android:textColor="@color/md_amber_400"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="4"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_p"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="p"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_m"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="m"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_z"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="z"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_j"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="j"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_t"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="t"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_n"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="n"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_g"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="g"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_y"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="y"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_c"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="ç"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_b"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="b"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_l"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="l"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_w"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="w"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_k"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="k"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_d"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="d"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="s"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_r"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="r"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Sección: C. Palatalizadas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="C. Palatalizadas"
+                android:textColor="@color/md_amber_400"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="4"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_px"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="px"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_nx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="nx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_gx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="gx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_vx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="vx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_tx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="tx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_bx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="bx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_lx2"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="lx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_fx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="fx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_cx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="çx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_dx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="dx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_sx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="sx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_kx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="kx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_zx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="zx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+
+                    <Button
+                        android:id="@+id/btn_jx"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="jx"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Sección: C. Oclusivas Sordas Aspiradas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="C. Oclusivas Sordas Aspiradas"
+                android:textColor="@color/md_amber_400"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="4"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_ph"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="ph"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_th"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="th"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_ch"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="çh"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_kh"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="kh"
+                        android:textSize="20dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Sección: C. Oclusivas Sordas Palatales Aspiradas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="C. Oclusivas Sordas Palatales Aspiradas"
+                android:textColor="@color/md_amber_400"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="4"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_pxh"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="pxh"
+                        android:textSize="18dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_txh"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="txh"
+                        android:textSize="18dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_cxh"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="çxh"
+                        android:textSize="18dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_kxh"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="kxh"
+                        android:textSize="18dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Sección: Consonante Retrofleja -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Consonante Retrofleja"
+                android:textColor="@color/md_amber_400"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="4"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_retro1"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text="rr"
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_retro2"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text=""
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_retro3"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text=""
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                    <Button
+                        android:id="@+id/btn_retro4"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:text=""
+                        android:textSize="24dp"
+                        android:textColor="@android:color/white"
+                        android:background="@drawable/boton_cuadro"
+                        android:layout_margin="2dp"
+                        android:onClick="reproducirSonido"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
 </LinearLayout>

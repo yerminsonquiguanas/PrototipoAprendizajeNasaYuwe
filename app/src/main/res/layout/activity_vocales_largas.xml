@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,198 +8,234 @@
     android:background="@drawable/backgroundmain"
     tools:context=".VocalesLargas">
 
+    <!--  BARRA SUPERIOR  -->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolVocales" android:text=""/>
+
+        <Button android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
 
         <TextView
-            android:id="@+id/tuTextViewId"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:layout_marginTop="10dp"
+            android:layout_centerInParent="true"
+            android:layout_centerVertical="true"
             android:shadowColor="@color/md_brown_600"
             android:shadowDx="1"
             android:shadowDy="1"
-            android:shadowRadius="5.5"
+            android:shadowRadius="4"
             android:text="Vocales Largas"
             android:textColor="@color/md_amber_400"
-            android:textSize="28dp"
+            android:textSize="18sp"
             android:textStyle="bold" />
+    </RelativeLayout>
 
-        <Button
-            android:id="@+id/buttonSalir"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/back"
-            android:onClick="VolVocales"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonCerrar"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="70dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/casa"
-            android:onClick="VMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonVMenu"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="120dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/exit"
-            android:onClick="Cerrar"
-            android:text="" />
+    <!--BARRA DE VOCALES ãa ẽe ĩi ũu -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:background="#CC000000"
+        android:paddingStart="8dp" android:paddingEnd="8dp"
+        android:paddingTop="5dp" android:paddingBottom="5dp">
 
         <Button
             android:id="@+id/buttonvocala"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="60dp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
             android:background="@color/md_pink_100"
             android:onClick="Vocal_a"
             android:text="aa"
             android:textAllCaps="false"
+            android:textSize="18sp"
             android:textStyle="bold" />
 
         <Button
             android:id="@+id/buttonVocale"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="60dp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
             android:background="@color/md_pink_A700"
             android:onClick="Vocal_e"
             android:text="ee"
             android:textAllCaps="false"
+            android:textSize="18sp"
             android:textStyle="bold" />
 
         <Button
             android:id="@+id/buttonVocali"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="60dp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
             android:background="@color/md_amber_600"
             android:onClick="Vocal_i"
             android:text="ii"
             android:textAllCaps="false"
+            android:textSize="18sp"
             android:textStyle="bold" />
 
-        <Button
-            android:id="@+id/buttonVocalo"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="60dp"
+        <Button android:id="@+id/buttonVocalu"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
             android:background="@color/md_blue_400"
-            android:onClick="Vocal_o"
-            android:text="uu"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+            android:text="uu" android:textAllCaps="false"
+            android:textStyle="bold" android:textSize="18sp"
+            android:onClick="Vocal_o"/>
+    </LinearLayout>
 
-        <Button
-            android:id="@+id/buttona1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocala1"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+    <!-- PUNTOS INDICADORES -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="22dp"
+        android:orientation="horizontal" android:gravity="center"
+        android:background="#88000000">
 
-        <Button
-            android:id="@+id/buttone1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocale1"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+        <View android:id="@+id/dot1" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#FFFFFF"/>
+        <View android:id="@+id/dot2" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot3" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot4" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot5" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot6" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot7" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot8" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+    </LinearLayout>
 
-        <Button
-            android:id="@+id/buttoni1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocali1"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+    <!--  vocal imagen palabra + traducción + audio -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:background="#EEFFFFFF"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
 
-        <Button
-            android:id="@+id/buttono1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocal1o"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+        <!-- COLUMNA IZQUIERDA: vocal grande -->
+        <LinearLayout
+            android:layout_width="70dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
 
-        <Button
-            android:id="@+id/buttona2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocala2"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+            <TextView android:id="@+id/txtVocalActual"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:text="aa"
+                android:textSize="26sp" android:textStyle="bold"
+                android:textColor="#C0392B"
+                android:gravity="center"
+                android:background="#22C0392B"/>
+        </LinearLayout>
 
-        <Button
-            android:id="@+id/buttone2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocale2"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+        <!-- COLUMNA CENTRAL: imagen clickeable -->
+        <LinearLayout
+            android:layout_width="474dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
 
-        <Button
-            android:id="@+id/buttoni2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocali2"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+            <ImageView
+                android:id="@+id/imgEjemplo"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:onClick="escucharActual"
+                android:scaleType="fitCenter"
+                android:src="@drawable/vnaa_ej1" />
+        </LinearLayout>
 
-        <Button
-            android:id="@+id/buttono2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Vocalo2"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+        <!-- COLUMNA DERECHA: palabra + traducción + botón -->
+        <LinearLayout
+            android:layout_width="140dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="0dp">
 
-    </RelativeLayout>
+            <TextView android:id="@+id/txtPalabraNasa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="kaakhakhe'j"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:gravity="center"
+                android:layout_marginBottom="6dp"
+                android:shadowColor="#000000"
+                android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+
+            <TextView android:id="@+id/txtTraduccion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="asar"
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:layout_marginBottom="14dp"/>
+
+            <Button android:id="@+id/btnEscucharEjemplo"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="🔊 Escuchar"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:background="#2E7D32"
+                android:onClick="escucharActual"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!--ANTERIOR / CONTADOR / SIGUIENTE -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonAnterior"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="◀  ANTERIOR"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:background="#757575"
+            android:onClick="anteriorEjemplo"/>
+
+        <TextView android:id="@+id/txtContador"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="8dp" android:layout_marginEnd="8dp"
+            android:text="1 / 8"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+
+        <Button android:id="@+id/buttonSiguiente"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="SIGUIENTE  ▶"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:background="#2E7D32"
+            android:onClick="siguienteEjemplo"/>
+    </LinearLayout>
 </LinearLayout>

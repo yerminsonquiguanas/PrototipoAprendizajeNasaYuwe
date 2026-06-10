@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Guarda este archivo como res/drawable/circulo_color.xml -->
+<!-- Se usa como base; el color se cambia desde Java con setColorFilter() -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#FFFF00"/>
+    <stroke android:width="3dp" android:color="#FFFFFF"/>
+</shape>

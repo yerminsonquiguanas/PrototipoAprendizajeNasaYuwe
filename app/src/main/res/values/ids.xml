@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="txtEjemplo" type="id" />
+    <item name="cardEnero" type="id" />
+    <item name="cardFebrero" type="id" />
+    <item name="cardMarzo" type="id" />
+    <item name="cardAbril" type="id" />
+    <item name="cardMayo" type="id" />
+    <item name="cardJunio" type="id" />
+    <item name="cardJulio" type="id" />
+    <item name="cardAgosto" type="id" />
+    <item name="cardSeptiembre" type="id" />
+    <item name="cardOctubre" type="id" />
+    <item name="cardNoviembre" type="id" />
+    <item name="cardDiciembre" type="id" />
+    <item name="tabMujer" type="id" />
+    <item name="btnP2" type="id" />
+    <item name="tabHombre" type="id" />
+    <item name="tabPublico" type="id" />
+    <item name="contenidoMujer" type="id" />
+    <item name="contenidoHombre" type="id" />
+    <item name="contenidoPublico" type="id" />
+    <item name="txtTabMujer" type="id" />
+    <item name="txtTabHombre" type="id" />
+    <item name="txtTabPublico" type="id" />
+</resources>

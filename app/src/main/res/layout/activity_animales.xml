@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,198 +8,179 @@
     android:background="@drawable/backgroundmain"
     tools:context=".Animales">
 
+    <!-- BARRA SUPERIOR -->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolVocales" android:text=""/>
+
+        <Button android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
 
         <TextView
-            android:id="@+id/tuTextViewId"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:layout_marginTop="10dp"
-            android:shadowColor="@color/md_brown_600"
-            android:shadowDx="1"
-            android:shadowDy="1"
-            android:shadowRadius="5.5"
-            android:text="Los animales"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Los Animales"
             android:textColor="@color/md_amber_400"
-            android:textSize="28dp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonSalir"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/back"
-            android:onClick="VolVocales"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonCerrar"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="70dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/casa"
-            android:onClick="VMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonVMenu"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="120dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/exit"
-            android:onClick="Cerrar"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonAnimal1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_pink_100"
-            android:onClick="Animal1"
-            android:text="jiba"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_pink_A700"
-            android:onClick="Animal2"
-            android:text="misx"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal3"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_amber_600"
-            android:onClick="Animal3"
-            android:text="atalx"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal4"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_blue_400"
-            android:onClick="Animal4"
-            android:text="Kuçxi"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal5"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal5"
-            android:text="yuwe'sx"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal6"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal6"
-            android:text="fxiç"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal7"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal7"
-            android:text="piisxa"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonoAnimal8"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal8"
-            android:text="tub"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal9"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal9"
-            android:text="kapla"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal10"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal10"
-            android:text="sxuma"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal11"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal11"
-            android:text="Kaça"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonAnimal12"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_100"
-            android:onClick="Animal12"
-            android:text="çxavxi"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
+            android:textSize="20sp" android:textStyle="bold"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1" android:shadowDy="1" android:shadowRadius="4"/>
     </RelativeLayout>
+
+    <!-- PUNTOS INDICADORES -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="22dp"
+        android:orientation="horizontal" android:gravity="center"
+        android:background="#88000000">
+
+        <View android:id="@+id/dot1"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#FFFFFF"/>
+        <View android:id="@+id/dot2"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot3"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot4"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot5"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot6"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot7"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot8"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot9"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot10" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot11" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot12" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="4dp" android:background="#44FFFFFF"/>
+    </LinearLayout>
+
+    <!--  ZONA PRINCIPAL: 3 columnas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:background="#EEFFFFFF"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <!-- COLUMNA IZQUIERDA: emoji / ícono del animal -->
+        <LinearLayout
+            android:layout_width="70dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView android:id="@+id/txtEmojiAnimal"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:text="🐴"
+                android:textSize="36sp"
+                android:gravity="center"
+                android:background="#22000000"/>
+        </LinearLayout>
+
+        <!-- COLUMNA CENTRAL: imagen grande clickeable -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <ImageView android:id="@+id/imgAnimal"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:src="@drawable/anim_jiba"
+                android:scaleType="fitCenter"
+                android:clickable="true"
+                android:focusable="true"
+                android:onClick="escucharAnimal"/>
+        </LinearLayout>
+
+        <!-- COLUMNA DERECHA: nombre Nasa Yuwe + español + botón -->
+        <LinearLayout
+            android:layout_width="140dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="6dp">
+
+            <!-- Nombre en Nasa Yuwe -->
+            <TextView android:id="@+id/txtNombreNasa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="jiba"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:gravity="center"
+                android:layout_marginBottom="4dp"
+                android:shadowColor="#000000"
+                android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+
+            <!-- Nombre en español -->
+            <TextView android:id="@+id/txtNombreEspanol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Caballo"
+                android:textSize="17sp"
+                android:textColor="#444444"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Botón escuchar -->
+            <Button android:id="@+id/btnEscucharAnimal"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="🔊 Escuchar"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:background="#2E7D32"
+                android:onClick="escucharAnimal"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- ANTERIOR / CONTADOR / SIGUIENTE -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonAnterior"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="◀  ANTERIOR"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:background="#757575"
+            android:onClick="anteriorAnimal"/>
+
+        <TextView android:id="@+id/txtContador"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="8dp" android:layout_marginEnd="8dp"
+            android:text="1 / 12"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+
+        <Button android:id="@+id/buttonSiguiente"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="SIGUIENTE  ▶"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:background="#2E7D32"
+            android:onClick="siguienteAnimal"/>
+    </LinearLayout>
 </LinearLayout>

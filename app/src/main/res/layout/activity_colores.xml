@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,198 +8,365 @@
     android:background="@drawable/backgroundmain"
     tools:context=".Colores">
 
+    <!--BARRA SUPERIOR -->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
 
         <TextView
-            android:id="@+id/tuTextViewId"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:layout_marginTop="10dp"
-            android:shadowColor="@color/md_brown_600"
-            android:shadowDx="1"
-            android:shadowDy="1"
-            android:shadowRadius="5.5"
-            android:text="Los colores"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Los Colores"
             android:textColor="@color/md_amber_400"
-            android:textSize="28dp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonSalir"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/back"
-            android:onClick="VolMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonCerrar"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="70dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/casa"
-            android:onClick="VMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonVMenu"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="120dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/exit"
-            android:onClick="Cerrar"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonColor1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_yellow_A200"
-            android:onClick="Color1"
-            android:text="Amarillo"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_light_blue_500"
-            android:onClick="Color2"
-            android:text="Azul"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor3"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_red_A400"
-            android:onClick="Color3"
-            android:text="Rojo"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor4"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_light_green_A400"
-            android:onClick="Color4"
-            android:text="Verde"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor5"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_blue_grey_100"
-            android:onClick="Color5"
-            android:text="Gris"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor6"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/black"
-            android:onClick="Color6"
-            android:text="Negro"
-            android:textColor="@color/white"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor7"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_orange_A400"
-            android:onClick="Color7"
-            android:text="Naranja"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor8"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_deep_purple_500"
-            android:onClick="Color8"
-            android:text="Morado"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor9"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_brown_600"
-            android:onClick="Color9"
-            android:text="Marron"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor10"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_amber_50"
-            android:onClick="Color10"
-            android:text="Blanco"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor11"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_pink_400"
-            android:onClick="Color11"
-            android:text="Rosado"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonColor12"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_statusbar_translucent"
-            android:onClick="Color12"
-            android:text=""
-            android:textAllCaps="false"
-            android:textStyle="bold" />
+            android:textSize="20sp" android:textStyle="bold"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1" android:shadowDy="1" android:shadowRadius="4"/>
     </RelativeLayout>
+
+    <!--TARJETA COLOR SELECCIONADO -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="90dp"
+        android:orientation="horizontal"
+        android:background="#DDFFFFFF"
+        android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:paddingTop="8dp" android:paddingBottom="8dp"
+        android:gravity="center_vertical">
+
+        <!-- Círculo grande del color seleccionado -->
+        <View android:id="@+id/circuloGrande"
+            android:layout_width="68dp" android:layout_height="68dp"
+            android:background="@drawable/circulo_color"
+            android:layout_marginEnd="16dp"/>
+
+        <!-- Textos -->
+        <LinearLayout
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView android:id="@+id/txtColorEspanol"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Selecciona un color"
+                android:textSize="20sp" android:textStyle="bold"
+                android:textColor="#222222"/>
+
+            <TextView android:id="@+id/txtColorNasa"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="—"
+                android:textSize="16sp"
+                android:textColor="#1B5E20"
+                android:textStyle="italic"/>
+        </LinearLayout>
+
+        <!-- Botón escuchar -->
+        <Button android:id="@+id/btnEscuchar"
+            android:layout_width="90dp" android:layout_height="44dp"
+            android:text="🔊"
+            android:textSize="22sp"
+            android:background="#2E7D32"
+            android:textColor="#FFFFFF"
+            android:onClick="escucharColor"/>
+    </LinearLayout>
+
+    <!-- CUADRÍCULA DE CÍRCULOS -->
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:paddingTop="10dp" android:paddingBottom="10dp">
+
+            <!-- FILA 1: Amarillo / Azul / Rojo / Verde-->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="10dp">
+
+                <!-- Amarillo -->
+                <LinearLayout android:id="@+id/cardColor1"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color1">
+                    <View android:id="@+id/circulo1"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Sxkitx" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Amarillo" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Azul -->
+                <LinearLayout android:id="@+id/cardColor2"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color2">
+                    <View android:id="@+id/circulo2"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ẽeçem" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Azul" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Rojo -->
+                <LinearLayout android:id="@+id/cardColor3"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color3">
+                    <View android:id="@+id/circulo3"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Beh" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Rojo" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Verde -->
+                <LinearLayout android:id="@+id/cardColor4"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color4">
+                    <View android:id="@+id/circulo4"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Çeenx" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Verde" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- FILA 2: Gris / Negro / Naranja / Morado -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="10dp">
+
+                <!-- Gris -->
+                <LinearLayout android:id="@+id/cardColor5"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color5">
+                    <View android:id="@+id/circulo5"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Tuhme" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Gris" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Negro -->
+                <LinearLayout android:id="@+id/cardColor6"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color6">
+                    <View android:id="@+id/circulo6"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Khũçx" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Negro" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Naranja -->
+                <LinearLayout android:id="@+id/cardColor7"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color7">
+                    <View android:id="@+id/circulo7"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Lem" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Naranja" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Morado -->
+                <LinearLayout android:id="@+id/cardColor8"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color8">
+                    <View android:id="@+id/circulo8"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ka'k Kite" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Morado" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- FILA 3: Marrón / Blanco / Rosado -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Marrón -->
+                <LinearLayout android:id="@+id/cardColor9"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color9">
+                    <View android:id="@+id/circulo9"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Wa'k" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Marrón" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Blanco -->
+                <LinearLayout android:id="@+id/cardColor10"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color10">
+                    <View android:id="@+id/circulo10"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Çxihme" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Blanco" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Rosado -->
+                <LinearLayout android:id="@+id/cardColor11"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:orientation="vertical" android:gravity="center"
+                    android:layout_margin="6dp"
+                    android:onClick="Color11">
+                    <View android:id="@+id/circulo11"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:background="@drawable/circulo_color"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Be'çxa" android:textSize="11sp"
+                        android:textColor="#FFFFFF" android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Rosado" android:textSize="10sp"
+                        android:textColor="#FFFF99" android:textStyle="italic"
+                        android:shadowColor="#000000" android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+                </LinearLayout>
+
+                <!-- Celda vacía para alinear -->
+                <View
+                    android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"
+                    android:layout_margin="6dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
 </LinearLayout>

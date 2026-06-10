@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".CuentoCuatro">
+
+    <!--BARRA SUPERIOR-->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolVocales" android:text=""/>
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="La arracacha"
+            android:textColor="@color/md_amber_400"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- PESTAÑAS-->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="46dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <!-- Pestaña Español -->
+        <LinearLayout
+            android:id="@+id/tabEspanol"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#B8860B"
+            android:paddingStart="6dp" android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🇪🇸"
+                android:textSize="16sp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/txtTabEspanol"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Español"
+                android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/btnEscucharEspanol"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:background="#99000000"
+                android:src="@android:drawable/ic_btn_speak_now"
+                android:padding="4dp"
+                android:contentDescription="Escuchar español"/>
+        </LinearLayout>
+
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="#555555"/>
+
+        <!-- Pestaña Nasa Yuwe -->
+        <LinearLayout
+            android:id="@+id/tabNasaYuwe"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#333333"
+            android:paddingStart="6dp" android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🌿"
+                android:textSize="16sp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/txtTabNasa"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nasa Yuwe"
+                android:textColor="#AAAAAA" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/btnEscucharNasa"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:background="#99000000"
+                android:src="@android:drawable/ic_btn_speak_now"
+                android:padding="4dp"
+                android:contentDescription="Escuchar Nasa Yuwe"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!--CONTENIDO ESPAÑOL-->
+    <ScrollView
+        android:id="@+id/contenidoEspanol"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="14dp" android:paddingBottom="24dp">
+
+            <!-- Tarjeta con fondo semitransparente -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DDFFFFFF"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="14dp" android:paddingBottom="16dp">
+
+                <!-- Encabezado de sección -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <View android:layout_width="4dp" android:layout_height="22dp"
+                        android:background="#B8860B" android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📖 Cuento en Español"
+                        android:textColor="#B8860B" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Texto del cuento -->
+                <TextView
+                    android:id="@+id/textEspanol"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Cuenta la familia de Rafael que tenía un buen sembrado cerca a su casa, hubo un tiempo de verano muy fuerte que secó el sembrado y por largo tiempo les tocó aguantar hambre.
+\n\nPasado el verano los niños frecuentaban el sembrado para buscar comida y cierto día vieron una mata escondida y la arrancaron, vieron que tenía unos nabos (tubérculos) muy antojosos y los llevaron a la casa y así saciaron el hambre.
+\n\nEn una segunda ocasión los niños volvieron al sembrado a buscar esa mata y cuando llegaron a ésta, la mata se había convertido en una señora y se los comió.
+\n\nEn los demás sembrados estaba ocurriendo lo mismo, la comunidad aterrorizada al ver que los niños estaban desapareciendo, fueron donde un médico a consultar para ver como evitar que esta mujer acabara con los niños.
+\n\nEl médico refrescó la comunidad y les dijo que se trataba del espíritu de la arracacha (ã's namu) dueño de la arracacha, quien quiere darnos comida para evitar la hambruna. Al darse cuenta de lo sucedido la comunidad fue a coger este espíritu y cuando la atraparon la quemaron, y al explotar sus piernas cayeron en el sembrado y con el tiempo, después de la luna llena, vieron varias matas y variedades de arracacha, cuentan que los nabos tenían forma de los muslos de los niños que se comía la viejita. Desde ese momento la comunidad tuvo abundante comida."
+                    android:textColor="#222222"
+                    android:textSize="17sp"
+                    android:lineSpacingExtra="7dp"
+                    android:textAlignment="textStart"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!--  CONTENIDO NASA YUWE -->
+    <ScrollView
+        android:id="@+id/contenidoNasa"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="14dp" android:paddingBottom="24dp">
+
+            <!-- Tarjeta con fondo semitransparente verde -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DD1B5E20"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="14dp" android:paddingBottom="16dp">
+
+                <!-- Encabezado de sección -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <View android:layout_width="4dp" android:layout_height="22dp"
+                        android:background="#A5D6A7" android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🌿 Kiwe Yuwe — Nasa Yuwe"
+                        android:textColor="#A5D6A7" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Texto del cuento -->
+                <TextView
+                    android:id="@+id/textNasaYuwe"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Rafael we’sxa najin tuthe’je, nyafxteya uuhnisa sena ewsa jipuneth yat utxa, napa teçx ente sena çxhãçxha sekneka uuhnisas jxuka adxi’jneka txa pa’ka wala wẽneta.
+\n\nSek een skhẽwnite luçxwe’sxa tadxineta mjih ehsu ũ’ pakwena, teecx ente teeçx tasxkwe uyneta, paçkweneka ũsu aça khubeneta, txã tasxkwe nxun ewsa neka jiphu aça yatnet jxuna uj, txawã wẽas ikhneta.
+\n\nLuçxwe’sxa es ki sxwedneta ki txã tasxkwes pakweya, napa mjih ehte pahte, teeçx u’y neka u’pu, txã u’ythe luçxkwesa’s ũ’neka.
+\n\nVxite mjih ehsu txãwẽyneka skhena usu, nasawe’sxa luçxkwe txa witskuth, the walas neta pabejxa uh, khicx ma nxutxpenxa lucxkwes jxuka pembakamen.
+\n\nThẽ wala nasawe’sxa’s jxukanas kfxizenekh, aça najinek, txã u’ykwe’nxu ã's namu txã u’ju, aça kwe’sxa’s ũ’ peesiapa wẽjçx uukamen. Nasawe’sxa txã jiyuçxa ã's namu’s pakweya ujneta, uweçxa ã's namu’s kabneta, ã's ksxaws kabte ũhpaneka txãwte ma mjih ehsu neka ububu. A’te tadxiste nasawe’sxa mjih ehsu tadxite, ã's tasx meh uyneta, aça txã tasxkwe’nxu luuçx jibe nawã jitx. Txã skhẽwte nasawe’sxa wẽmeneta."
+                    android:textColor="#FFFF99"
+                    android:textSize="17sp"
+                    android:lineSpacingExtra="7dp"
+                    android:textAlignment="textStart"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

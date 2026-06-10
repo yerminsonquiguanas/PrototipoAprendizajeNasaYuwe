@@ -96,4 +96,19 @@ public class MenuPrincipal extends AppCompatActivity {
         Intent intent = new Intent(this, Animales.class);
         startActivity(intent);
     }
+
+    public void Numeros(View view) {
+        Intent intent = new Intent(this, Numeros.class);
+        startActivity(intent);
+    }
+
+    public void Meses(View view) {
+        Intent intent = new Intent(this, Meses.class);
+        startActivity(intent);
+    }
+
+    public void Tiempos(View view) {
+        Intent intent = new Intent(this, Tiempos.class);
+        startActivity(intent);
+    }
 }

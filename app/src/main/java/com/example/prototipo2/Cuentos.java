@@ -58,14 +58,26 @@ public class Cuentos extends AppCompatActivity {
     }
 
     public void VCuento1(View view) {
+        Intent intent = new Intent(this, CuentoUno.class);
+        startActivity(intent);
+        finish();
     }
 
     public void VCuento2(View view) {
+        Intent intent = new Intent(this, CuentoDos.class);
+        startActivity(intent);
+        finish();
     }
 
     public void VCuento3(View view) {
+        Intent intent = new Intent(this, CuentoTres.class);
+        startActivity(intent);
+        finish();
     }
 
     public void VCuento4(View view) {
+        Intent intent = new Intent(this, CuentoCuatro.class);
+        startActivity(intent);
+        finish();
     }
 }

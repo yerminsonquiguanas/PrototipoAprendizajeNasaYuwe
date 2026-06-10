@@ -42,7 +42,7 @@
             android:layout_height="80dp"
             android:layout_marginStart="20dp"
             android:layout_marginTop="50dp"
-            android:background="@drawable/setting"
+            android:background="@drawable/icon_info"
             android:onClick="Iraconfig"
             android:text="" />
 
@@ -74,5 +74,26 @@
             android:text=""
             android:onClick="Iramenu"/>
 
+        <TextView
+            android:id="@+id/soundText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="320dp"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="5.5"
+            android:text="Sonido"
+            android:textColor="@color/md_falcon_A400"
+            android:textSize="28dp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/Offsonido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="130dp"
+            android:layout_marginTop="328dp" />
     </RelativeLayout>
 </LinearLayout>

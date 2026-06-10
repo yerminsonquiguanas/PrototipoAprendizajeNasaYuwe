@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,198 +8,199 @@
     android:background="@drawable/backgroundmain"
     tools:context=".Productos">
 
+    <!--BARRA SUPERIOR-->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonVmenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
 
         <TextView
-            android:id="@+id/tuTextViewId"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:layout_marginTop="10dp"
-            android:shadowColor="@color/md_brown_600"
-            android:shadowDx="1"
-            android:shadowDy="1"
-            android:shadowRadius="5.5"
-            android:text="Los productos"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Los Productos"
             android:textColor="@color/md_amber_400"
-            android:textSize="28dp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonSalir"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/back"
-            android:onClick="VolMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonVmenu"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="70dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/casa"
-            android:onClick="VMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonCerrar"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="120dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/exit"
-            android:onClick="Cerrar"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonProducto1"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto1"
-            android:text="Yuca"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto2"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto2"
-            android:text="Platano"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto3"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto3"
-            android:text="Café"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto4"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto4"
-            android:text="Limon"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto5"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto5"
-            android:text="Ajos"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto6"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto6"
-            android:text="Arracacha"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto7"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto7"
-            android:text="Zapallo"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto8"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="160dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto8"
-            android:text="Cebolla"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto9"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto9"
-            android:text="Cilantro"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto10"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="220dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto10"
-            android:text="Caña"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto11"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto11"
-            android:text="Guinedo"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonProducto12"
-            android:layout_width="130dp"
-            android:layout_height="80dp"
-            android:layout_marginStart="540dp"
-            android:layout_marginTop="260dp"
-            android:background="@color/md_green_300"
-            android:onClick="Producto12"
-            android:text="Ají"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
+            android:textSize="20sp" android:textStyle="bold"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1" android:shadowDy="1" android:shadowRadius="4"/>
     </RelativeLayout>
+
+    <!-- PUNTOS INDICADORES -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="22dp"
+        android:orientation="horizontal" android:gravity="center"
+        android:background="#88000000">
+
+        <View android:id="@+id/dot1"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#FFFFFF"/>
+        <View android:id="@+id/dot2"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot3"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot4"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot5"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot6"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot7"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot8"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot9"  android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot10" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot11" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+        <View android:id="@+id/dot12" android:layout_width="10dp" android:layout_height="10dp" android:layout_margin="3dp" android:background="#44FFFFFF"/>
+    </LinearLayout>
+
+    <!--  ZONA PRINCIPAL: rombo grande + nombre + botón  -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:background="#EEFFFFFF"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <!-- COLUMNA IZQUIERDA: número del producto -->
+        <LinearLayout
+            android:layout_width="54dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView android:id="@+id/txtNumeroProducto"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="1"
+                android:textSize="22sp" android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:background="#2E7D32"/>
+        </LinearLayout>
+
+        <!-- COLUMNA CENTRAL: ROMBO GRANDE con imagen clickeable -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <!-- FrameLayout para el rombo grande -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center">
+
+                <!-- Cuadrado rotado 45° = rombo grande -->
+                <View android:id="@+id/romboGrande"
+                    android:layout_width="180dp"
+                    android:layout_height="180dp"
+                    android:layout_gravity="center"
+                    android:rotation="45"
+                    android:background="@drawable/rombo_producto"/>
+
+                <!-- Imagen dentro del rombo, clickeable -->
+                <ImageView android:id="@+id/imgProducto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:src="@drawable/prod_yuca"
+                    android:scaleType="centerCrop"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:onClick="escucharProducto"/>
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+        <!-- COLUMNA DERECHA: nombres + botón escuchar -->
+        <LinearLayout
+            android:layout_width="140dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingStart="6dp">
+
+            <!-- Nombre en Nasa Yuwe grande -->
+            <TextView android:id="@+id/txtNombreNasa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nxaa"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:gravity="center"
+                android:layout_marginBottom="4dp"
+                android:shadowColor="#000000"
+                android:shadowDx="1" android:shadowDy="1" android:shadowRadius="2"/>
+
+            <!-- Nombre en español -->
+            <TextView android:id="@+id/txtNombreEspanol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Yuca"
+                android:textSize="17sp"
+                android:textColor="#444444"
+                android:textStyle="italic"
+                android:gravity="center"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Botón escuchar -->
+            <Button android:id="@+id/btnEscucharProducto"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                android:text="🔊 Escuchar"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:background="#2E7D32"
+                android:onClick="escucharProducto"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!--ANTERIOR / CONTADOR / SIGUIENTE -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonAnterior"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="◀  ANTERIOR"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:background="#757575"
+            android:onClick="anteriorProducto"/>
+
+        <TextView android:id="@+id/txtContador"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="8dp" android:layout_marginEnd="8dp"
+            android:text="1 / 12"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+
+        <Button android:id="@+id/buttonSiguiente"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="SIGUIENTE  ▶"
+            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+            android:background="#2E7D32"
+            android:onClick="siguienteProducto"/>
+    </LinearLayout>
 </LinearLayout>

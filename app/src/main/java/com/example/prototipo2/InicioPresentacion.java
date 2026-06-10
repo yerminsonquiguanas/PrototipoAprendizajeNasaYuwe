@@ -7,31 +7,52 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.support.v7.app.AppCompatActivity;
 import android.view.View;
+import android.widget.Switch;
 import android.widget.TextView;
+import android.widget.CompoundButton;
 
 public class InicioPresentacion extends AppCompatActivity {
 
-    private MediaPlayer mediaPlayer; // Declara MediaPlayer
+    private MediaPlayer mediaPlayer;
+    private Switch switchSonido;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_inicio_presentacion);
 
-        // Inicializar MediaPlayer con el archivo de audio
+        // MEDIA PLAYER
         mediaPlayer = MediaPlayer.create(this, R.raw.rondapresentacion);
-        mediaPlayer.setLooping(true); // Para que se repita continuamente
-        mediaPlayer.start(); // Iniciar la reproducción
+        mediaPlayer.setLooping(true);
+        mediaPlayer.start();
 
-        // Obtén el TextView por su ID
+        //SWITCH SONIDO
+        switchSonido = findViewById(R.id.Offsonido);
+        switchSonido.setChecked(true);
+
+        switchSonido.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+
+                if (isChecked) {
+                    if (!mediaPlayer.isPlaying()) {
+                        mediaPlayer.start();
+                    }
+                } else {
+                    if (mediaPlayer.isPlaying()) {
+                        mediaPlayer.pause();
+                    }
+                }
+            }
+        });
+
+        // TEXTO ANIMADO
         TextView textView = findViewById(R.id.tuTextViewId);
         String textoCompleto = "WEÇX YUWEKWE";
-
-        // Setea el texto vacío al principio
         textView.setText("");
 
-        // Usa un `Handler` para agregar cada letra gradualmente
-        new Handler().postDelayed(new Runnable() {
+        Handler handler = new Handler();
+        handler.postDelayed(new Runnable() {
             int index = 0;
 
             @Override
@@ -39,17 +60,17 @@ public class InicioPresentacion extends AppCompatActivity {
                 if (index < textoCompleto.length()) {
                     textView.setText(textView.getText().toString() + textoCompleto.charAt(index));
                     index++;
-                    // Llama a este Runnable de nuevo para agregar la siguiente letra
-                    new Handler().postDelayed(this, 150); // Ajusta el tiempo para la velocidad
+                    handler.postDelayed(this, 150);
                 }
             }
         }, 150);
     }
 
+    //CICLO DE VIDA
+
     @Override
     protected void onPause() {
         super.onPause();
-        // Pausar la música cuando la actividad no está en primer plano
         if (mediaPlayer != null && mediaPlayer.isPlaying()) {
             mediaPlayer.pause();
         }
@@ -58,8 +79,7 @@ public class InicioPresentacion extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
-        // Reanudar la música cuando la actividad vuelve a primer plano
-        if (mediaPlayer != null) {
+        if (mediaPlayer != null && switchSonido.isChecked()) {
             mediaPlayer.start();
         }
     }
@@ -67,12 +87,13 @@ public class InicioPresentacion extends AppCompatActivity {
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        // Liberar recursos de MediaPlayer cuando la actividad se destruye
         if (mediaPlayer != null) {
             mediaPlayer.release();
             mediaPlayer = null;
         }
     }
+
+    // PANTALLA COMPLETA
 
     @Override
     public void onWindowFocusChanged(boolean hasFocus) {
@@ -92,7 +113,6 @@ public class InicioPresentacion extends AppCompatActivity {
     public void onConfigurationChanged(Configuration newConfig) {
         super.onConfigurationChanged(newConfig);
 
-        // Mantener pantalla completa al rotar
         getWindow().getDecorView().setSystemUiVisibility(
                 View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
                         | View.SYSTEM_UI_FLAG_LAYOUT_STABLE
@@ -102,23 +122,21 @@ public class InicioPresentacion extends AppCompatActivity {
                         | View.SYSTEM_UI_FLAG_FULLSCREEN);
     }
 
+    // BOTONES
+
     public void Iraconfig(View view) {
-        Intent intent = new Intent(this, Settings_activity.class);
-        startActivity(intent);
+        startActivity(new Intent(this, Acercade_activity.class));
     }
 
     public void Iramenu(View view) {
-        Intent intent = new Intent(this, MenuPrincipal.class);
-        startActivity(intent);
+        startActivity(new Intent(this, MenuPrincipal.class));
     }
 
     public void Irausuario(View view) {
-        Intent intent = new Intent(this, Usuario.class);
-        startActivity(intent);
+        startActivity(new Intent(this, Usuario.class));
     }
 
     public void Irachatbot(View view) {
-        Intent intent = new Intent(this, Chatbot.class);
-        startActivity(intent);
+        startActivity(new Intent(this, Chatbot.class));
     }
 }

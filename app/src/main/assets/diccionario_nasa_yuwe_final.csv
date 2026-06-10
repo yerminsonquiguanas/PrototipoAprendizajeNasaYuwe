@@ -19,33 +19,33 @@ Hacer algo indebido.;Açxame yuu
 Calentarse.;Açxaa
 Tapar ,cubrir, echar.;Afxihb
 claro, transparente, limpio, guama.;Afx
-Aclarar, limpiarse.;afxi
+Aclarar;afxi
 lugar.;Ah
 humo.;Ah
 Ahumar, producirhumo.;Ah ksxí'ta'j
 ahumado;Ah uwenxi
 Cocinar.;Ah
-Humear, ahumar.;Ahaa
+Humear.;Ahaa
 consabor a humo.;Ah ah
-condesprecio, congesto despectivo.;ahçe
-Despreciar, odiar.;açe
+desprecio;ahçe
+Despreciar.;açe
 Azotar.;Ajwed
 perro.;Alku
-perrito, perrillo.;Alkukwe
+perrito.;Alkukwe
 media arroba.;Almun
 arveja.;Alpes
 batea de madera.;Altesa
 lobo.;Alum
 hacha.;Am
 surco, era.;Ab
-Echar, depositar, poner.;Abu
+depositar, poner.;Abu
 Alzarera, levantar un surco;Abu'j
 Echar en varios puntos o partes.;Abu'bu
 Rebosar, hervir.;Abx
 Acto de hervir, rebosar.;Abii
 El agua está hirviendo;yu' abiiça'
 dueño, patrón, señor.;Amu
-achero, dueño del hacha, señor del hacha.;Amwe'sx
+achero;Amwe'sx
 altasara, altusar.;Anayün
 Envolver, enrrollar, recoger.;aduu
 enrollado, envuelto.;Adni
@@ -61,7 +61,7 @@ Acción de fruncir la cara, hacer un gesto despectivo.;Azu
 Mostra rlos dientes amenazantemente.;Azu'zu
 Pelar los dientes.;a'zxi
 año.;a'kafx
-ahuyama, zapallo, calabaza.;Ape
+zapallo, calabaza.;Ape
 Agonizar, desmadejarse.;Ape
 Osar, escarbar, cosechar.;aphu
 Cerrar, tapar, cubrir.;aphaa
@@ -100,7 +100,7 @@ Telar.;Atxhtel
 madero horizontal del telar.;Atxh tel kuse
 madero vertical del telar.;Atxh tel çxida
 anaco;Atxh tul
-"aproximante a, ""y"" en castellano.";Aça'
+y;Aça'
 Desplomarse, tambalear.;Açkwe
 asco, repugnancia.;Açejx
 despreciado, odiado.;Açeni
@@ -124,7 +124,7 @@ Por acá.;Aysu
 Aquí.;Ayte
 En este lado ;Ayu
 Por aquí.;Ayuy
-Nativo de acá;aykawe'sx
+Nativo;aykawe'sx
 Pisar;A'khi'j
 Colgar.;A'kx
 colgado.;A'kxni
@@ -147,14 +147,14 @@ cernidor, cedazo, susunga.;A'çhanisa
 Eses de estrellas.;A'zx
 a ver si;Aan
 chacana para llevar enfermos;Aadas
-ahora, recién, ya, hoy,;Ãçxh
+hoy;Ãçxh
 más tarde.;Ãçxhaçxh
-esta generación, gente contemporánea.;Ãçxhkawe'sx
+nueva generación;Ãçxhkawe'sx
 para hoy, para lo reciente.;Ãçxhwe'sx
-suficiente, completo, satisfactorio.;Ãh
-Poder, completar, alcanzar.;Ãha
-Cometer falta, fallar, incumplir.;Ãhmee yüu
-indigno, deficiente.;Ãhmeesa
+completo;Ãh
+lograr;Ãha
+fallar, incumplir.;Ãhmee yüu
+deficiente.;Ãhmeesa
 pequeño indigno.;Ãhmeekwesa
 poderoso, capaz.;Ãhsa
 avispa.;Ãnwẽse
@@ -171,16 +171,16 @@ Enfermarse, sufrir dolor.;Ãça'a
 sano.;Ãça'mee
 elenfermo, el paciente.;Ãça'sa
 Desojar.;Ãçha
-aji.;Ãwã
-aji pimentón.;Ãwã peezx
-aji picante.;Ãwã pihç
-estrella, astros.;Ã'
-Empollar, echarse, encluecarse.;Ã'pxhi
-la clueca.;Ã'pxhsa
+ají.;Ãwã
+pimentón.;Ãwã peezx
+ají picante.;Ãwã pihç
+estrella.;Ã'
+Empollar.;Ã'pxhi
+clueca.;Ã'pxhsa
 arracacha.;Ã's
 arrascadera.;Ã'sx
-evidente, claro, a la luz de, abiertamente.;Ãa
-si es claro, si es evidente.;Ãadxiha'
+evidente;Ãa
+claro;Ãadxiha'
 obligadamente.;Ãadxihme
 Cuando;Bakaçx
 nunca.;Bakaçx yuhpa
@@ -188,8 +188,8 @@ cualquier tiempo.;Bakaçxpa
 en cualquier tiempo.;Bakaçxtepa
 Calentarse.;Baji
 Calentarse.;baçxi
-Calentar;Baaji'i
-cabuya, fique.;Bahç
+Calentar;Baaji'j
+cabuya.;Bahç
 cabuyera.;Bahç eh
 Mata de cabuya;Bahç tasx
 Espina de cabuya;Bahç çhuçh
@@ -215,7 +215,7 @@ Estarcolgado, estar desmadejado.;Bekwena u'p
 rojo, rojizo.;Beh
 rojo claro, rozado.;Beh çximekãh
 Rojo encendido.;Behbeh
-Anaranjado;Behbeh lem
+Anaranjado;Llem
 Enrojecerse.;Beh yuu
 Arder.;Behe
 vela;Bela
@@ -257,7 +257,7 @@ Menstruar.;Kakwe yu' vxaa
 fiebre.;Kakwe sek
 Sentarse, posar, aterrizar, descender.;kaçxh
 asiento, silla, banca.;Kaçxhni
-Cavar, abrir, oyar, taladrar, hacer un hueco.;kafxi'j
+Cavar.;kafxi'j
 hueco, hoyo, agujero, cueva, nicho.;Kafx
 tío.;Kahka
 suegro.;Kahkathé'j
@@ -349,7 +349,7 @@ Hacer lavar las manos.;kaakhwẽçxa'ja
 Hacer brillar, hacer alumbrar.;kaakweethe'j
 Hacer poner los cientos, los fundamentos.;kaaçxida'ja
 Hacer sentar a alguien, hacer calmar.;kaaçxhi'ji
-cacho (préstamo del español).;kaaçxu
+cacho.;kaaçxu
 Hacer firmar (prestamo del español).;kaafirmaĩ'j
 Hacer vivir, hacer convivir, armonizar.;kaafxi'ze'j
 Hacer vivir, hacer convivir.;Kfxi'ze'j
@@ -371,7 +371,7 @@ Hacer rezar, orar.;kaalxĩsa'ja
 Hacer casar, hacer legitimar el matrimonio.;kaaba'ja
 Mandar hervir.;kaabi'ji
 Ahogarse.;kaabuçhe
-abio, fiambre, merienda.;Kaame
+ ;Kaame
 Colocar espanta pájaros, simbolizar a alguien.;kaanasa'ja
 Pegar, estampar algo con goma, unir.;kaanuki'j
 Hacerdejar, hacer abandonar. ;kaanvxitu'ju
@@ -454,8 +454,8 @@ Hacer recordar, hacer pensar.;kaayaki'ji
 Hacer endeudar.;kaayulu'ju
 Hacer cambiar;kaayu'pthe'je
 Hacer fracasar, tropezar, caer;kaayu'spẽthe'je
-Subir, emerger.;kãh
-lograr, alcanzar.;kãha
+Subir.;kãh
+Completar.;kãha
 Completar.;kãaja'ja
 conejo.;kãhpx
 cusumbe,coatí.;Kaça
@@ -525,7 +525,7 @@ oloroso, fétido.;Khãp
 Abrigarse, protegerse de la lluvia.;khã'
 hormiga.;khã'kha
 hormiga.;khãg
-grillo, chapulete.;khã'sx
+grillo.;khã'sx
 langosta (insecto).;khã'sx wala
 bordón, bastón de mando;Khaabu
 ortiga.;khãas
@@ -533,7 +533,7 @@ abajo;khee
 por aquí abajo.;aykhe
 muy allá abajo;khekhenaju
 Los de muy allá abajo;khekhenajuwe'sx
-Bajarse, descender, caber, ponerse el sol;khẽhe
+undirse.;khẽhe
 Pasa hacia arriba sobre terreno semiplano, entrar en un agujero.;khẽwũ
 esófago.;Khẽedxi'j
 volteado, boca arriba, hacia arriba.;Khetee
@@ -544,7 +544,7 @@ Desatar, desamarrar.;khibu
 Desatar varios amarres;Khibtede
 catarata, salto de agua.;Khise
 Hacer tener, engendrar.;khi'phu'ju
-Hacer, convenir, comprometerse a.;Khĩ
+comprometerse;Khĩ
 caña brava.;Khĩn
 plantío de caña brava.;Khĩ eh
 planta de caña brava.;Khĩ tasx
@@ -555,7 +555,7 @@ helécho.;Khwẽ'yã
 primero, primeramente.;Khwẽ'y
 Arrancar, desenraizar.;khubee
 Desarraigarse.;Khubete
-ceniza, pólvora, gris.;Khuuç
+ceniza, pólvora.;Khuuç
 lejía;Khuuçyu'
 Borrar, limpiar, olvidar una falta.;khũkh
 borrador.;Khũkhu
@@ -603,7 +603,7 @@ apellidos.;Kiwe yase
 asunto de tierras (justicia y ordenamiento indígena);Kiwe yuwe
 lagartija perezosa;Kiwelxilx
 centella (planta).;Kiwedawa
-el chorro de agua, cascada.;Ki'na
+cascada.;Ki'na
 Hacer el chorro, construir la caída de agua.;Ki'na'j
 Poner, Colocar.;ki'p
 Poner repetidas veces.;ki'pu'pu
@@ -611,8 +611,8 @@ otravez, nuevamente, de nuevo.;Ki'kin
 Guardar el día santo, hacer dieta.;ki's
 el domingo.;Ki'sen
 mitad de la semana.;Ki'spxãh
-la semana.;Ki'su
-en la otra semana;Vxite ki'sute
+semana.;Ki'su
+semana próxima.;Vxite ki'sute
 el diente.;Ki'th
 Extraer diente;Ki'th kutxi'j
 Hacer golpear, hacer chocar.;kiika'ja
@@ -627,7 +627,7 @@ que ¿qué?.;Kĩh
 Talonear el caballo.;Kihta
 muchas cosas.;Kĩh Kĩhpa
 cualquier cosa, alguna cosa.;Kĩhpa
-nada, nulo, negativo.;Kĩh yuhpa
+nada;Kĩh yuhpa
 ¿por qué?;Kĩh yuhpa'ka
 Inclinar la cabeza, agacharse.;Kĩiçhu
 Hacer tocar, permitir tocar el vientre y acomodar el bebé.;kjxa'dxi'ji
@@ -676,7 +676,7 @@ la frente.;Knene
 Hacer un hechizo.;Kne's
 Pegar algo sobre otra superficie con un pegante.;Kne'ta'j
 corredor, pasillo de la casa.;Kneetul
-guineo (especie de plátano).;Kneyũ
+guineo.;Knenxũ
 Chamuscar.;kzeevxi
 Entristecer, hacer sufrir.;knxusu'j
 Alcanzar, acertar.;kpahkx
@@ -697,8 +697,8 @@ Tomarse la tarea de empujar a.;kpaaupaki
 Tomarse la tarea de halar a.;kpaawẽzxi
 Tomarse la tarea hablar por.;kpaawe'we
 Tomarse la tarea de escuchar por.;kpaawẽse'je
-herida lastimadura.;Kpã'
-Herir, lastimar.;Kpã'vxit
+herida.;Kpã'
+Herir.;Kpã'vxit
 herido, lastimado.;Kpã' vxitni
 atracador, malhechor, el maloso.;Kpã' vxitsa
 Herirse, lastimarse.;Kpã'yũu
@@ -710,7 +710,7 @@ Permitir que le den una palmada en el rostro.;kpeetxa'ja
 Bañar, hacer bañar.;kpeeũ'ju
 trueno, rayo.;Kpi'sx
 relámpago.;Kpi'sx kwehne
-Caerrayo.;Kpi'sx kĩh
+rayo.;Kpi'sx kĩh
 Tronar.;Kpi'sx we'we
 guayaba.;Kpiida
 capitán.;Kpiitan
@@ -744,7 +744,7 @@ Hacer reír.;ksxiika'ja
 alrededor.;Ktadxii
 hacer sentir señas.;ktã'nxi'ji
 Cruzar, pasar al otro lado.;Ktehka
-Cruzar, pasar al otro lado.;Kteeka
+Cruzar.;Kteeka
 Apretar.;kteez
 Hacer parar, detener la enfermedad.;ktiisxi'ji
 Hacer ver, permitir un diagnóstico.;kthegu'ju
@@ -782,7 +782,7 @@ Arrugarse, fruncir la cara.;Kwe'zu
 nosotros, nosotras.;Kwe'sx
 el mozo, el muchacho.;Kwẽ
 Abollar, volverse una trisa y no servir para nada.;kwẽtxaa
-varios, muchos, bastantes.;Kũj
+varios.;Kũj
 Pocos, no muchos.;Kũjme
 ave torcaz.;Kuhtxil
 caldo, ajiaco, sopa.;Kujxa
@@ -799,7 +799,7 @@ candelilla, luciérnaga.;Kuupxh
 Desgranar (frijol, guama).;kupxhi
 Meter repetidas veces;Kupthe'the
 Quebrajar el maíz.;Kupxtede
-la noche.;Kus
+noche.;Kus
 anochecer.;kusu
 Quitar, despojar, desheredar.;kusa'ja
 mañana.;Kuskay
@@ -845,7 +845,7 @@ flor de maíz;kutxh vxiiç
 maíz capio;kutxh wahwa
 flauta.;Kuvx
 el flautista.;Kuvxsaa
-el de la flauta.;Kuvxtewe'sx
+flautero;Kuvxtewe'sx
 el tumor, absceso,el chupo.;Kuw
 Formar un tumor.;kuwuu
 Hacer coger.;kuwe'je
@@ -928,7 +928,7 @@ por allí.;Kxsu
 Mentar, mencionar, nombrar.;ksusu
 laguitarra, el tiple.;Kxtaala
 Rodear.;kxtadxii
-la basura.;Kxtã'
+basura.;Kxtã'
 Hacer basura.;kxtã'a'ja
 el polvo.;Kxtãtuhd
 allí.;Kxtee
@@ -1166,7 +1166,7 @@ Salvar, favorecer.;Ewte nvxiht
 el poder.;Ewuninas
 Poder.;Ewuu
 Mejorarse, componerse.;Ewu
-leña, leño.;E'kx
+leña.;E'kx
 atrás, detrás, después.;E's
 Ir detrás de.;E'ste u'j
 Seguir detrás de.;E'ste yuh
@@ -1226,7 +1226,7 @@ Encogerse.;Fxita
 nudillo.;Fxiçku'g
 espeso, coloidoso.;Fxiçe
 curi, cuy.;Fxiçh
-semilla, colino, pajilla, raza.;Fxiw
+semilla;Fxiw
 Recoger granos de.;fxiwuu
 distinto, diferente, extraño, desconocido.;Fxiy
 igual, parecido, similar, idéntico.;Fxiymee
@@ -1246,7 +1246,7 @@ la escritura.;Fxi'jnisa
 perdiz (ave).;Fxi'l
 tarde.;Fxi'ze
 atardecer.;Fxi'ze
-Vivir, pasar la vida.;Fxi'ze
+Vivir;Fxi'ze
 convivir, vivir juntos;ih fxi'ze
 Vivir, estar vivos.;ĩtxi fxi'ze
 la convivencia, la vida.;Fxi'zeni
@@ -1306,7 +1306,7 @@ instrumento para matar;ikhni
 homicida, verdugo;ikhsa
 tú (pronombre femenino);içxa
 junto, en compañía.;Ih
-Golpearse, chocarse.;iika
+Golpear.;iika
 tú (para niña pariente);Ihçxa
 escremento, estiércol.;Ime
 oler, seguir el rastro por el olor.;imu's
@@ -1495,10 +1495,10 @@ Tratar bruscamente, tratar sin compasión.;Juuna' yuu
 severo, duro, brusco, temible.;Juuna'sa
 ayer.;Jũ'na
 anteayer;Jũ'nakhe
-el año pasado.;Jũna a'kafx
+año pasado.;Jũna a'kafx
 anoche.;Jũ'na kus
 antenoche.;Jũ'na kuskhe
-la semana pasada.;Jũ'na ki'su
+semana pasada.;Jũ'na ki'su
 vez, vuelta.;Jwed
 Desenredar, desmadejar.;Jwedtude
 Hacer una marre con varias vueltas.;jwedu
@@ -1664,7 +1664,7 @@ collareja (paloma montes).;Lu'sub
 loco;Luuku
 Enloquecer.;Luuku vxit
 Enloquecerse.;Luuku yu
-niño, niña.;Luuçx
+niño;Luuçx
 niñito, niñita.;Luuçxkwe
 infanticida.;Luuçx ikhsa
 bebé, criatura.;Luuçx le'çxkwe
@@ -1673,7 +1673,7 @@ arroz.;Luus
 naranja;Lxima
 Limón;Lximun
 lindero;Lxideru
-castellano, español;Lxiinu
+castellano;Lxiinu
 león;Lxuun
 pepinillo.;Lxavx
 barro o materia en estado coloidal;Lxib
@@ -1741,7 +1741,7 @@ cilantro.;Me'sukwe
 no ser, no estar.;Mee
 di, dílo.;Meh
 cucarachero (pájaro);Meeçxika
-¡siembra!.;Meeh
+siembra;Meeh
 el higüillo.;Memee
 por favor.;Meen
 o. ;Meeçxa'
@@ -1887,7 +1887,7 @@ hijastra;Niisa npaasa
 gordo.;Niisx
 el abuelo.;Niisx
 engordarse;Niisxi
-la madre.;Njĩ'j
+madre.;Njĩ'j
 Madre e hija;Pnjĩj
 madrastra;Njĩ'j npassa
 tia materna.;Njĩ'j'jyũkwe
@@ -1919,7 +1919,7 @@ Llover;Nus pa'j
 invierno;Nus pa'j een
 el tiempo del diluvio ;Nus pa'j ĩkh
 escampar;Nus pĩi
-Caer lluvia;Nus kĩh
+llover;Nus kĩh
 tormenta, tempestad;Nus wejxa dxi'j
 hacer invierno;Nusuu
 Limpiar, enjabonar.;Nuy ate
@@ -2020,7 +2020,7 @@ Moquear.;Nxutxhi
 lanzadera (urdimbre del telar);Nxuwẽ
 guatin .;Nxu'px le'çxkwe
 guagua, paca.;Nxu'px wala
-Tener sed.;Nxu'wẽ
+sediento;Nxu'wẽ
 tambien;pa
 pues, haber;pakx
 trama, hilo horizontal del telar;pakhe
@@ -2247,12 +2247,12 @@ Regalar repetidas veces.;peesusu
 la pareja.;Peetam
 Estar apretado en un lugar.;Peetezu
 mejicano, calabaza.;Peethe
-Dar sabor, penetrar, impregnar.;Peethẽh
+penetrar;Peethẽh
 espia ;Peethegu
 Espiar.;Peethegu'j
 condimentado.;Peethẽnisa
 hoja de mejicano.;Peeçtxhã'
-tía por linaje paterno.;Peeçuhç
+tía paterno.;Peeçuhç
 Persuadir;peevxisxa
 economizar.;peevxisxa'ja
 Enseñar.;peevxya'ja
@@ -2263,7 +2263,7 @@ el que ama.;Peeykãasa
 amor, misericordia;Peeykãawã'j
 amor profundo.;Peeykãaweete
 tia materna;Peeyũkwe
-Pedir, solicitar.;pẽhy
+Pedir;pẽhy
 garganta.;Pẽtxh
 ronco;Pẽtxh aphni
 Derribar, tumbar.;pẽtxhi
@@ -2283,7 +2283,7 @@ la canilla.;Pil
 la pantorrilla.;Pil tutxh
 médico tradicional;Pilwe'sx
 el aliso(árbol).;Pizuu
-el roble.;Pizx
+roble.;Pizx
 picadura.;Pizx
 Hacer muescas.;pizxi'j
 pijao.;Pipxsxavx
@@ -2321,7 +2321,7 @@ Abrirse repetidas veces.;Phatete
 chistoso, ocioso.;Phay
 Bromear, chancear.;Phay we'we
 Toser.;Phãhã
-Toser repetidas veces.;Phãha'ja
+Toser varias veces.;Phãha'ja
 Arreglar.;pheu'ju
 care ta,ca riblanco.;Pheelu
 Encontrar algo.;phiiwuu
@@ -2428,12 +2428,12 @@ Alfiler, gancho, prendedor.;Puçu
 Ayudar, apoyar, dar la mano.;pu'çxh
 ayudar, compartir, solidarizarse.;pu'çxhi'çxh
 la ayuda.;Pu'çxhni
-el ayudante, el que ayuda.;Pu'çxhsa
+ayudante;Pu'çxhsa
 el que va a ayudar.;Pu'çxhwa'jsa
 Brillar.;Pu'ynene
 Encontrarse con otro en el camino.;pu'ikhẽuw
 servir de escondite, servir de garantía.;pu'ze'j
-Alzar, levantar.;pu'kis
+Alzar;pu'kis
 levantar repetidas veces.;pu'kisu'su
 Plantarse duro, sostenerse.;pu'kith
 Palpar, tocar con la mano.;Pu'tata
@@ -2505,7 +2505,7 @@ zarco.;Saatilx
 Alimentar, cuidar.;Sã'jĩ
 kujaco(planta de champú);Sba'kwe
 Envolver, cobijar, cubrir.;skaad
-Atizar la candela, avivar.;skatxhĩ'j
+Atizar, avivar.;skatxhĩ'j
 Pasar hacia abajo.;skhẽw
 el que pasa.;Skhẽwsaa
 pasajero, fugaz.;Skhẽwwa'jsa
@@ -2545,7 +2545,7 @@ inútil, inservible.;Seelpimeesa
 útil, servible.;Seelpisa
 terrible, horrible.;Seena'
 cosa horrible.;Seena'sa
-Bajar, descender de la montaña, brotar.;sẽh
+Bajar;sẽh
 barbasco.;Sẽ'j
 Fingir.;sẽ'je
 el cielo.;Sielu
@@ -2584,7 +2584,7 @@ Cortar continuadas veces.;spẽ'the'th
 pegajoso.;Spiina'
 lo pegajoso, brea.;Spiina'sa
 Despejar;spahb
-la cebolla.;Spuulxa
+cebolla.;Spuulxa
 Torcer, enrrollar.;spuud
 Verter, enbasar, vaciar un líquido.;skihw
 el calabazo.;Skiw tuka
@@ -2621,7 +2621,7 @@ la vejiga.;Su'stu'j
 el azúcar.;Suukal
 Sobar;sũkh
 Sobar repetidas veces.;Sũkha'kha
-Pensar, creer, suponer, imaginar.;sũhu'
+suponer;sũhu'
 desnudo, sin nada.;Sũpx
 Desnudarse, desvestirse.;sũpii
 Desnudar, limpiar, desyerbar.;sũpi'ji
@@ -2698,7 +2698,7 @@ escarmenar.;Sxude
 silencio.;Sxuuna'
 Callar, hacer callar, dejar sin palabras.;Sxuuna' nvxiht
 Estar callado, estar en silencio.;Sxuuna'u'p
-Hacer callar, calmar, consolar.;Sxuuna' vxit
+silenciar;Sxuuna' vxit
 molleja.;Sxũtx
 choclo cocido.;Sxũpx
 calabaza para fabricar maracas.;Sxũpx tuka
@@ -2751,7 +2751,7 @@ base;Tasx
 padre;tata
 abuelo;Tata luul
 abuelo;tata wala
-los padres.;Tatawe'sx
+padres.;Tatawe'sx
 objeto arqueado.;Tatxh
 puente arqueado;Tatxhweh
 chumbe.;Taaw
@@ -2826,7 +2826,7 @@ Mayorcito.;thẽ'jkwe
 Consultar con el medico tradicional.;Thẽ'j we'we
 médico.;Thẽ'j yu'çe'jsa
 envejecerse.;thẽ'j
-adulto, mayor, jecho.;Thẽ'jsa
+mayor;Thẽ'jsa
 mayores.;Thẽ'jwe'sx
 Durar, demorar.;Thẽeyuu
 ahorcar.;thuku
@@ -2847,7 +2847,7 @@ sordo, sin oreja.;Thu'wẽ muçx
 sordo, lesionado del oído;Thu'wẽ puuple
 avismo;Tkaafx
 tagal;Tkaal
-la pacunga.;Tku'z
+pacunga.;Tku'z
 Togoima;Tkuyma
 trapiche.;Tlaapiçxi
 plátano.;Tlu
@@ -2865,7 +2865,7 @@ cuchara.;tuuçxa'tx
 Tocar, tocar un instrumento;tuka
 gris, pardo, seniso.;Tuhme
 castaño;Tuhme wa'k
-lugardrenado,lugarseco.;Tuhme
+lugar drenado,lugar seco.;Tuhme
 gris claro;Tuhm tuhme
 polvo.;Tuhd
 polvero.;Kiwe tuhd
@@ -2999,7 +2999,7 @@ limpio, aseado;çehk
 planchudo.;çep
 Aplastar, aplanchar.;çepuu
 Robar.;çẽ'e
-azul, verde;çẽy
+verde;çẽy
 espalda.;çiz
 mora;çhyũn
 Extender los brazos, abrir los brazos.;çha'ya
@@ -3151,13 +3151,13 @@ señora blanca.;U'sxa
 la mujer, la hembra;U'y
 las concuñadas.;U'y pnyaakh
 menstración;U'y wee
-la suegra;U'y thẽ'j
-Morirse, estar enfermo;Uu
+suegra;U'y thẽ'j
+Morir;Uu
 Muerte, dia de luto;Uu een
 ¿comon están?;Uuçmekwe'
 Aplanar, nivelar, allanar.;uukwe'j
 lo sembrado.;Uuhni
-la siembra.;Uuhni
+siembra.;Uuhni
 Agricultor;Uuhsa
 Expresión de asombro;Uuju
 muerto.;Uuni
@@ -3197,7 +3197,7 @@ batatata;ũth
 muchilero;ũth vxihçxa
 esperar, aguardar, dar tiempo;ũythas
 comida;ũ'
-comer, alimentar;ũ'wẽ
+comer;ũ'wẽ
 granero, despensa;ũ' jxaaw yat
 moler, triturar;ũ'kh
 yo;ũ'kwe
@@ -3208,7 +3208,7 @@ año pasado;ju'na a'kafx
 ante noche;ju'na kus
 semana pasada;ju'na kisu
 anteayer;ju'nakhe
-llorar, aullar;ũ'ne
+llorar;ũ'ne
 llanto;ũ'ne petxkhakh
 alimento, comestible;ũ'nisa
 comedor;ũ'sa
@@ -3224,7 +3224,7 @@ Disminuir, achicar;ũuçxi
 corazón;ũus
 valiente;ũus çxhãçxha
 el valiente;ũus çxhãçxhasa
-pensar, analizar, reflexionar;ũus yahtx
+pensar;ũus yahtx
 pensamiento;ũus yatxni
 enojarse;ũusaçxa
 sentir rabia, sentir enojo;ũusaçxa yahtx
@@ -3330,7 +3330,7 @@ cangrejo.;Wãka
 Tambalear.;Wãka'ka
 hiél.;Wãjx
 eltabaco.;wãjx
-abejón, abejorro.;Wãwã
+abejón.;Wãwã
 comadreja, zorrillo.;wãyãy
 gargantilla, collar.;Wã'çxha
 Granos, hongos;Wã'ji
@@ -3360,7 +3360,7 @@ puente techado;Weh yat
 hamaca;Weh
 poco, algo, mas o menos;wehkwe
 ni un poco, por nada, ni siquiera.;Weh yuhpa
-duro.;Wejx
+duro, más.;Wejx
 Endurecerse.;Wejxi
 más.;Wejx
 viento, aire, espíritu.;Wejxa
@@ -3373,7 +3373,7 @@ guacamayo;Welx wala
 pez, pescado.;Wẽdx
 zabaleta;Kwẽ kiwe wẽdx
 escama;Wẽdx kha'tx
-anxuelo;Wẽdx nxuhz
+anzuelo;Wẽdx nxuhz
 atarraya;Wẽdx ukhe
 Pescar.;Wẽdx uwe
 pescador.;Wẽdx uwesaa
@@ -3457,7 +3457,7 @@ picante, amargo;Yaah
 ser amargo, ser picante;yahha'
 trampa.;yahkx
 Atrapar;Yahtx
-Pensar, recordar, sentir, despertar;yaatxi
+recordar;yaatxi
 Probar alimentos;yahpe
 Sacudir, estrujar, hacer trasbocar.;Yahta
 Hacerse odiar, disgustarse.;Yahçe
@@ -3481,7 +3481,7 @@ casa.;Yat
 techo;Yat kahkwe
 huesped;Yat ptxi'jsa
 familiar;Yattewe'sx
-adelante, primero, antes;Yaç
+adelante, primero;Yaç
 antepasados;yaçkawe'sx
 guiar, llevar, arrear;Yaçki'p
 Temblar. ;yayaa
@@ -3556,7 +3556,7 @@ cierto;yuha
 Venir.;yuh
 cordón de carne.;Yuja'j
 Cordonea rcarne, tasajear;yuja'ja
-aguja;Yũhz
+aguja;Nxũhz
 ojo de aguja;Yũz kafx
 Estar de pié.;Yujuçxa ũs
 ni siquiera, por nada.;Yuhpa
@@ -3602,7 +3602,7 @@ Terminar pleito;Yuwe uçxha
 Presentar una queja, inconformidad;Yuwe ũs
 persona que presenta la queja;Yuwe ũssa
 Reconciliar.;Yuwe ewuu
-e!agua.;Yu'
+agua.;Yu'
 agua caliente;Yu' açxa
 agua tibia;Yu' bajx
 agua fría;Yu'fxize
@@ -3699,3 +3699,15 @@ bicicleta;çam talx
 video beam;çam kapna sa'sa
 televisor;çam tasxsa'
 camara;çam ãphsa
+gracias;pay
+balón;kajxãd
+hombre;piçthe
+mujer;u'y
+joven;piçtahtx
+hablemos;weweka
+Azul;Ẽeçem
+Morado;Ka'k kite
+Rosado;Be'çxa
+Marrón;Wa'k
+Café;Fxtũ nxinx
+Ajos;Akhus

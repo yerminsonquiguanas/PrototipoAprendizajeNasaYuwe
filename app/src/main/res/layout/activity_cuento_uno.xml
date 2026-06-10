@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".CuentoUno">
+
+    <!--BARRA SUPERIOR-->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolVocales" android:text=""/>
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Tío conejo y la minga de maíz"
+            android:textColor="@color/md_amber_400"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- PESTAÑAS-->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="46dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <!-- Pestaña Español -->
+        <LinearLayout
+            android:id="@+id/tabEspanol"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#B8860B"
+            android:paddingStart="6dp" android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🇪🇸"
+                android:textSize="16sp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/txtTabEspanol"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Español"
+                android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/btnEscucharEspanol"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:background="#99000000"
+                android:src="@android:drawable/ic_btn_speak_now"
+                android:padding="4dp"
+                android:contentDescription="Escuchar español"/>
+        </LinearLayout>
+
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="#555555"/>
+
+        <!-- Pestaña Nasa Yuwe -->
+        <LinearLayout
+            android:id="@+id/tabNasaYuwe"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#333333"
+            android:paddingStart="6dp" android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🌿"
+                android:textSize="16sp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/txtTabNasa"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nasa Yuwe"
+                android:textColor="#AAAAAA" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/btnEscucharNasa"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:background="#99000000"
+                android:src="@android:drawable/ic_btn_speak_now"
+                android:padding="4dp"
+                android:contentDescription="Escuchar Nasa Yuwe"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!--CONTENIDO ESPAÑOL-->
+    <ScrollView
+        android:id="@+id/contenidoEspanol"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="14dp" android:paddingBottom="24dp">
+
+            <!-- Tarjeta con fondo semitransparente -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DDFFFFFF"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="14dp" android:paddingBottom="16dp">
+
+                <!-- Encabezado de sección -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <View android:layout_width="4dp" android:layout_height="22dp"
+                        android:background="#B8860B" android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📖 Cuento en Español"
+                        android:textColor="#B8860B" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Texto del cuento -->
+                <TextView
+                    android:id="@+id/textEspanol"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="7dp"
+                    android:text="Tío Conejo, hábil y hambriento, quiso probar algo nuevo y sabroso. Muy de mañana, tomó su tinto caliente y salió a invitar a una minga a Tío Oso,Tío Tigre y Tío León para hacer una roza, con la promesa de sembrar y cosechar una rica semilla.
+                    \n\nEl juguetón Tío Conejo hizo creer a sus compañeros que ya tenía esa valiosa semilla, lo que era mentira. Como era muy autoritario, los puso a todos a trabajar. Al Tío Oso lo puso a socalar, al Tío Tigre le tocó tumbar los palos y al Tío León le encargó asentar la roza
+                    \n\nLuego de que realizaron la minga,y se contaron chistes y se hicieron chanzas, Tío Oso, Tío Tigre y Tío León,viendo que el terreno ya estaba preparado, se preocuparon porque sus tareas ya estaban terminadas y ni sombra de las semillas ni de las orejas de Tío Conejo.
+                    \n\nTío Conejo, tranquilo y sinvergüenza, improvisó
+cualquier mentira para responder. Ante la presión
+de la comunidad, se afanó y les entregó una
+espiga que se había encontrado. Al rato, alistaron
+una macana gigante y, con ritmo alegre,
+sembraron la espiga en el corazón del tul.
+\n\nLas plantas crecieron y el cultivo se puso
+bonito, pero ya se acercaba el tiempo de
+deshierba y Tío Conejo, que era muy
+astuto, los seguía envolviendo con sus
+mentiras. Los convocó de nuevo a una
+minga y les aseguró que iba a llegar antes
+que todos. Y el trabajo se hizo, un día tras
+otro… y Tío Conejo se comprometía una
+y otra y una vez, pero nunca asomaba su
+rosada nariz.
+\n\nLlegó la primera cosecha y Tío Conejo
+descubrió que la semilla era de maíz.
+La probó y le gustó tanto que decidió
+convocar un trabajo más grande. Tío
+Conejo pensó en seguir cultivando
+a costa de otros y así asegurarse una
+comida bien sabrosa. Como ya tenía
+experiencia y había guardado las
+mejores semillas, pensó en un terreno
+más grande.
+\n\nTío Conejo citó de nuevo a Tío Oso, Tío
+Tigre y Tío León. Sus compañeros,
+animados por sus palabras, volvieron
+a confiar y decidieron apoyarlo. Sin
+embargo, a pesar de la buena siembra
+y la buena cosecha, Tío Conejo hizo lo
+mismo que antes y los dejó solos
+trabajando.
+\n\nAnte esta situación, Tío Oso, Tío Tigre y Tío
+León decidieron llamar a Tío Conejo para
+señalarle su mal comportamiento.
+Hicieron la asamblea y le dijeron a Tío
+Conejo: «Compañero, como usted es tan
+hábil y a la vez tan pícaro, busque a alguien
+que le ayude a cuidar el sembrado».
+\n\nEntonces Tío Conejo, rascándose la
+barriga, empezó a pensar en el nuevo
+engaño. Se le ocurrió llamar a la Señora
+Gallina y a sus pollitos, y les propuso cuidar
+el sembrado. Pero como era tan grande el
+sembrado, tuvo que pensar en alguien
+más. Y entonces invitó a Doña Siska.
+\n\nTío Oso, Tío Tigre y Tío León convocaron
+a otra asamblea, en la que discutieron
+sobre el trabajo realizado por los nuevos
+invitados de Tío Conejo. Luego de opinar
+y evaluar, al final del día concluyeron que
+el cultivo, en vez de ir para adelante, iba
+para atrás. Cansados de las picardías de
+Tío Conejo, los tíos trabajadores
+empezaron a pensar en una estrategia:
+¡vamos a confrontar a Tío Conejo!
+\n\nPero Tío Conejo siguió inventando más
+diabluras siempre saliéndose con la suya.
+Fue así como al siguiente día, bien de
+mañanita, se levantó, tomó tinto y
+hablándoles bonito invitó otra vez a la minga."
+                    android:textAlignment="textStart"
+                    android:textColor="#222222"
+                    android:textSize="17sp" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!--  CONTENIDO NASA YUWE -->
+    <ScrollView
+        android:id="@+id/contenidoNasa"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="14dp" android:paddingBottom="24dp">
+
+            <!-- Tarjeta con fondo semitransparente verde -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DD1B5E20"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="14dp" android:paddingBottom="16dp">
+
+                <!-- Encabezado de sección -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <View android:layout_width="4dp" android:layout_height="22dp"
+                        android:background="#A5D6A7" android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🌿 Kiwe Yuwe — Nasa Yuwe"
+                        android:textColor="#A5D6A7" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Texto del cuento -->
+                <TextView
+                    android:id="@+id/textNasaYuwe"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Nxuukwe Kãhpx dxihthẽ´sa wẽeҫxa
+uyweene´ wetsa´s ki´ ewsa´s. Ew
+kusitey duuseyu´ aҫxha tuudxna
+pi´txya skwewne kahka esxa´vxa´s,
+kahka misx wala´s, vxite kahka
+lxuuna´s waҫyajinxa´, teeҫx fxi´wkwe´s
+uhҫxa´, thẽ´thẽ´ ῦ´wenawjĩ´ka´.
+\n\nNxuukwe Kãhpx paapwesethẽ´ ki´
+isxihthẽ´ja txãajx namikuwe´sxtxi
+ĩsxi´k fxi´w jipthu jĩҫxa,
+txãawe´sxtxiҫxaak mhiiya akh.
+Nxuukwe e´sxavxa´sa dxiika waҫyane´
+akh, aҫa nxuukwe misx walasa´ fxtuu
+uhkayane akh, ki´ nxuukwe lxuuna´s
+waҫ ktetyane´ akh.
+\n\nMjii pҫuҫte kahkawe´sxa´ ҫxakwe
+yuwe we´wena ῦsҫxa yahtxkuta
+fxi´wpa vxaame´a´k ki´ kãhpx thῦ´wa
+jxu´thẽ´pha.
+\n\nKãhpxa´ kijxҫxaapa nxu´ku´ka sxiwa´ja´s
+uyya´. Kdxiikuyahtheyu´ ῦphna u´ҫxa kutx
+txmiiҫxha´s ku´ka kaatu´. E´ste atx wal
+walasa´s kaaja´daҫxa takne´ uhya´ ee pxahju.
+\n\nTasx walaҫte eha wala zxi´ҫxkwe
+yune´, napa vxi´swa´ een ãjaҫte´
+kãhpxnxuune´ vxibuthẽ´yu´na´,
+isxiwe´ҫxa´ i´ ksxa´wune´,
+ki´ txansaytxii pitxwa´ja´s uyne´,
+txa´kwey pa´jatxna suuna. Mjii yuuҫte´
+kãhpxa kijxpayuҫẽmeeҫxapa wala
+ewna ji´ne´ pu´ҫxiҫmeeҫxaҫxaa.
+\n\nEh thẽ´tekuka nxukwe kãhpxa´ kutx
+fxi´wtepa jiyu´, txã´ju´ wejxkuka wala
+mjiinxa´ yahtx, vxitetx kmajiina.
+\n\nNxuukwe kãhpxa´ txayuune txã´we
+pkhakhesayu´na´ ki´ ipxi´txne
+nxuukwe´we´sxtxi, aҫa´ ki´pu`ҫxya
+yahtxi. Napa ῦ´ ew
+u´thẽ´pa kãhpxa´ txãweyçxaaka
+sxiiҫxa kmaji´.
+\n\nTxã´we nxuupaka tekh nxuukwesa´
+ipitxya yahtxi, nxuukwe kãhpxa´s
+newe´weya´ ewme yuunxi´s. Pkhakhe
+walate nxuukwe esxa´vxa´ najik: Ja´da
+pkhakhesagna ki´ dxik thẽgna´
+paakwe eh thẽgwa´sa´s. Txã´jite´ nxuukwe kãhpxnxu tutxha´s
+yuusepunte´ ki´ sxiiwãhja´s yahtxku.
+\n\nEh thẽ´gsa jxtey yuumete´ ki´ pkhakhe
+wala vxittxi´, naateyaja´ wala ew
+yafxtxi phadeҫxa atxahtx nxuukwe
+misx wala, nxuukwe esxavx ki´
+nxuukwe lxuuna´, vxite nxuukwe
+kãhpxtxi jxpxitxnxitx. Txãnsay
+we´weҫxa´ een pҫuҫteta´ jiyu´ eha´
+wejx yaҫu´ ῦ´ pkaҫxyeyu´ jweeka e´su
+u´. Kãhpx isxinxi´s kuҫxҫxa´
+nxinxukwewe´sxa dxi´ pakwetx
+nxuukwe kãhpx pa´kate.
+\n\nNapa naa tahtx leҫxkweyu´ jwe iҫxaka
+sxiina yaҫka kaseje´. Txaju´ kusitey
+kiiteҫxa duuseyu´ tudxpunte wejxka´
+zxiҫxkwe we´weҫxa ipi´tx."
+                    android:textColor="#FFFF99"
+                    android:textSize="17sp"
+                    android:lineSpacingExtra="7dp"
+                    android:textAlignment="textStart"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

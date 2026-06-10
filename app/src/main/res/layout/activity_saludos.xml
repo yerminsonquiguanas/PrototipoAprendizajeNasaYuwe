@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,116 +8,419 @@
     android:background="@drawable/backgroundmain"
     tools:context=".Saludos">
 
+    <!--BARRA SUPERIOR-->
     <RelativeLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolVocales" android:text=""/>
+
+        <Button android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
 
         <TextView
-            android:id="@+id/tuTextViewId"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:layout_marginTop="10dp"
-            android:shadowColor="@color/md_brown_600"
-            android:shadowDx="1"
-            android:shadowDy="1"
-            android:shadowRadius="5.5"
-            android:text="Las vocales"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Los Saludos"
             android:textColor="@color/md_amber_400"
-            android:textSize="28dp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonSalir"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/back"
-            android:onClick="VolVocales"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonCerrar"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="70dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/casa"
-            android:onClick="VMenu"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonVMenu"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="120dp"
-            android:layout_marginTop="10dp"
-            android:background="@drawable/exit"
-            android:onClick="Cerrar"
-            android:text="" />
-
-        <Button
-            android:id="@+id/buttonSaludoMujer"
-            android:layout_width="280dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_brown_500"
-            android:onClick="SaludoMujer"
-            android:text="Saludos mujeres"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <ImageView
-            android:id="@+id/buttonSaludoM"
-            android:layout_width="180dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="60dp"
-            android:background="@color/md_amber_600"
-            android:text="Vocales alargadas"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonSaludoH"
-            android:layout_width="280dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="140dp"
-            android:background="@color/md_blue_800"
-            android:onClick="SaludoHombre"
-            android:text="Saludos hombre"
-            android:textAllCaps="false"
-            android:textStyle="bold" />
-
-        <ImageView
-            android:id="@+id/buttonSaludoHombre"
-            android:layout_width="180dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="140dp"
-            android:background="@color/md_deep_purple_A100"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/buttonSaludoP"
-            android:layout_width="280dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="60dp"
-            android:layout_marginTop="220dp"
-            android:background="@color/md_pink_A400"
-            android:onClick="SaludoPublico"
-            android:textAllCaps="false"
-            android:text="Saludos al publico"
-            android:textStyle="bold" />
-
-        <ImageView
-            android:id="@+id/buttonSaludoPublico"
-            android:layout_width="180dp"
-            android:layout_height="60dp"
-            android:layout_marginStart="380dp"
-            android:layout_marginTop="220dp"
-            android:background="@color/md_amber_50" />
+            android:textSize="20sp" android:textStyle="bold"
+            android:shadowColor="@color/md_brown_600"
+            android:shadowDx="1" android:shadowDy="1" android:shadowRadius="4"/>
     </RelativeLayout>
+
+    <!--PESTAÑAS-->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="46dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <LinearLayout android:id="@+id/tabMujer"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#AD1457"
+            android:paddingStart="4dp" android:paddingEnd="4dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="👩  " android:textSize="16sp"/>
+            <TextView android:id="@+id/txtTabMujer"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Mujer"
+                android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="#555555"/>
+
+        <LinearLayout android:id="@+id/tabHombre"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#333333"
+            android:paddingStart="4dp" android:paddingEnd="4dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="👨  " android:textSize="16sp"/>
+            <TextView android:id="@+id/txtTabHombre"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Hombre"
+                android:textColor="#AAAAAA" android:textSize="13sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="#555555"/>
+
+        <LinearLayout android:id="@+id/tabPublico"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#333333"
+            android:paddingStart="4dp" android:paddingEnd="4dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🤝  " android:textSize="16sp"/>
+            <TextView android:id="@+id/txtTabPublico"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Público"
+                android:textColor="#AAAAAA" android:textSize="13sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!--CONTENIDO PESTAÑA MUJER (6 saludos)-->
+    <ScrollView android:id="@+id/contenidoMujer"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:visibility="visible">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="14dp" android:paddingEnd="14dp"
+            android:paddingTop="10dp" android:paddingBottom="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center" android:layout_marginBottom="10dp">
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="#AD1457"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="  👩 Saludos de Mujer  "
+                    android:textColor="#AD1457" android:textSize="14sp" android:textStyle="bold"/>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="#AD1457"/>
+            </LinearLayout>
+
+            <!-- M1 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa ma'kwa pe'te" android:textSize="20sp" android:textStyle="bold" android:textColor="#AD1457"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenos días (mujer)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnM1" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#AD1457" android:textColor="#FFFFFF" android:onClick="saludoM1"/>
+            </LinearLayout>
+
+            <!-- M2 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa ma'kwa fxi'ze" android:textSize="20sp" android:textStyle="bold" android:textColor="#AD1457"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenas tardes (mujer)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnM2" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#AD1457" android:textColor="#FFFFFF" android:onClick="saludoM2"/>
+            </LinearLayout>
+
+            <!-- M3 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa ma'kwa ikuus" android:textSize="20sp" android:textStyle="bold" android:textColor="#AD1457"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenas noches (mujer)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnM3" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#AD1457" android:textColor="#FFFFFF" android:onClick="saludoM3"/>
+            </LinearLayout>
+
+            <!-- M4 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="ma' upkwa" android:textSize="20sp" android:textStyle="bold" android:textColor="#AD1457"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="¿Cómo estás? (mujer)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnM4" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#AD1457" android:textColor="#FFFFFF" android:onClick="saludoM4"/>
+            </LinearLayout>
+
+            <!-- M5 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Weçx yuwe'kwa" android:textSize="20sp" android:textStyle="bold" android:textColor="#AD1457"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Bienvenida (mujer)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnM5" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#AD1457" android:textColor="#FFFFFF" android:onClick="saludoM5"/>
+            </LinearLayout>
+
+            <!-- M6 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Putxuunkha'w" android:textSize="20sp" android:textStyle="bold" android:textColor="#AD1457"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Hasta luego (mujer)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnM6" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#AD1457" android:textColor="#FFFFFF" android:onClick="saludoM6"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!--CONTENIDO PESTAÑA HOMBRE -->
+    <ScrollView android:id="@+id/contenidoHombre"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:visibility="gone">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="14dp" android:paddingEnd="14dp"
+            android:paddingTop="10dp" android:paddingBottom="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center" android:layout_marginBottom="10dp">
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="#1565C0"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="  👨 Saludos de Hombre  "
+                    android:textColor="#1565C0" android:textSize="14sp" android:textStyle="bold"/>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="#1565C0"/>
+            </LinearLayout>
+
+            <!-- H1 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa ma'ga pe'te" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenos días (hombre)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnH1" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#1565C0" android:textColor="#FFFFFF" android:onClick="saludoH1"/>
+            </LinearLayout>
+
+            <!-- H2 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa ma'ga fxi'ze" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenas tardes (hombre)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnH2" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#1565C0" android:textColor="#FFFFFF" android:onClick="saludoH2"/>
+            </LinearLayout>
+
+            <!-- H3 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa ma'ga ikuus" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenas noches (hombre)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnH3" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#1565C0" android:textColor="#FFFFFF" android:onClick="saludoH3"/>
+            </LinearLayout>
+
+            <!-- H4 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="ma' upga" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="¿Cómo estás? (hombre)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnH4" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#1565C0" android:textColor="#FFFFFF" android:onClick="saludoH4"/>
+            </LinearLayout>
+
+            <!-- H5 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Weçx yuwe'ga" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Bienvenido (hombre)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnH5" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#1565C0" android:textColor="#FFFFFF" android:onClick="saludoH5"/>
+            </LinearLayout>
+
+            <!-- H6 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Putxuunkha'w" android:textSize="20sp" android:textStyle="bold" android:textColor="#1565C0"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Hasta luego (hombre)" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnH6" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#1565C0" android:textColor="#FFFFFF" android:onClick="saludoH6"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!--  CONTENIDO PESTAÑA PÚBLICO (6 saludos)             -->
+    <ScrollView android:id="@+id/contenidoPublico"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:visibility="gone">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="14dp" android:paddingEnd="14dp"
+            android:paddingTop="10dp" android:paddingBottom="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center" android:layout_marginBottom="10dp">
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="#E65100"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="  🤝 Saludos al Público  "
+                    android:textColor="#E65100" android:textSize="14sp" android:textStyle="bold"/>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="#E65100"/>
+            </LinearLayout>
+
+            <!-- P1 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa, txansay ma'kwe pe'te" android:textSize="20sp" android:textStyle="bold" android:textColor="#E65100"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenos días a todos" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnP1" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#E65100" android:textColor="#FFFFFF" android:onClick="saludoP1"/>
+            </LinearLayout>
+
+            <!-- P2 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa, txansay ma'kwe fxi'ze" android:textSize="20sp" android:textStyle="bold" android:textColor="#E65100"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenas tardes a todos" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnP2" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#E65100" android:textColor="#FFFFFF" android:onClick="saludoP2"/>
+            </LinearLayout>
+
+            <!-- P3 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ewçxa, txansay ma'kwe ikuus" android:textSize="20sp" android:textStyle="bold" android:textColor="#E65100"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Buenas noches a todos" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnP3" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#E65100" android:textColor="#FFFFFF" android:onClick="saludoP3"/>
+            </LinearLayout>
+
+            <!-- P4 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Txansay ma' upkwe" android:textSize="20sp" android:textStyle="bold" android:textColor="#E65100"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="¿Cómo están todos?" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnP4" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#E65100" android:textColor="#FFFFFF" android:onClick="saludoP4"/>
+            </LinearLayout>
+
+            <!-- P5 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:layout_marginBottom="8dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Weçx yuwe'kwe" android:textSize="20sp" android:textStyle="bold" android:textColor="#E65100"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Bienvenidos a todos" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnP5" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#E65100" android:textColor="#FFFFFF" android:onClick="saludoP5"/>
+            </LinearLayout>
+
+            <!-- P6 -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="#EEFFFFFF"
+                android:paddingStart="14dp" android:paddingEnd="10dp" android:paddingTop="10dp" android:paddingBottom="10dp"
+                android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Putxuunkha'w" android:textSize="20sp" android:textStyle="bold" android:textColor="#E65100"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Hasta luego a todos" android:textSize="13sp" android:textColor="#555555" android:textStyle="italic"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnP6" android:layout_width="50dp" android:layout_height="50dp"
+                    android:text="🔊" android:textSize="20sp" android:background="#E65100" android:textColor="#FFFFFF" android:onClick="saludoP6"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
 </LinearLayout>

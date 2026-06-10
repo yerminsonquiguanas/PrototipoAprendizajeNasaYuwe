@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundmain"
+    tools:context=".CuentoTres">
+
+    <!--BARRA SUPERIOR-->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="#CC000000">
+
+        <Button
+            android:id="@+id/buttonSalir"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="8dp"
+            android:background="@drawable/back" android:onClick="VolVocales" android:text=""/>
+
+        <Button
+            android:id="@+id/buttonCerrar"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="52dp"
+            android:background="@drawable/casa" android:onClick="VMenu" android:text=""/>
+
+        <Button
+            android:id="@+id/buttonVMenu"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:layout_centerVertical="true" android:layout_marginStart="96dp"
+            android:background="@drawable/exit" android:onClick="Cerrar" android:text=""/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="La señora gallina y el grano de maíz"
+            android:textColor="@color/md_amber_400"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- PESTAÑAS-->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="46dp"
+        android:orientation="horizontal"
+        android:background="#CC000000">
+
+        <!-- Pestaña Español -->
+        <LinearLayout
+            android:id="@+id/tabEspanol"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#B8860B"
+            android:paddingStart="6dp" android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🇪🇸"
+                android:textSize="16sp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/txtTabEspanol"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Español"
+                android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/btnEscucharEspanol"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:background="#99000000"
+                android:src="@android:drawable/ic_btn_speak_now"
+                android:padding="4dp"
+                android:contentDescription="Escuchar español"/>
+        </LinearLayout>
+
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="#555555"/>
+
+        <!-- Pestaña Nasa Yuwe -->
+        <LinearLayout
+            android:id="@+id/tabNasaYuwe"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="horizontal" android:gravity="center"
+            android:background="#333333"
+            android:paddingStart="6dp" android:paddingEnd="6dp">
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🌿"
+                android:textSize="16sp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/txtTabNasa"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nasa Yuwe"
+                android:textColor="#AAAAAA" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <ImageButton
+                android:id="@+id/btnEscucharNasa"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:background="#99000000"
+                android:src="@android:drawable/ic_btn_speak_now"
+                android:padding="4dp"
+                android:contentDescription="Escuchar Nasa Yuwe"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!--CONTENIDO ESPAÑOL-->
+    <ScrollView
+        android:id="@+id/contenidoEspanol"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="14dp" android:paddingBottom="24dp">
+
+            <!-- Tarjeta con fondo semitransparente -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DDFFFFFF"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="14dp" android:paddingBottom="16dp">
+
+                <!-- Encabezado de sección -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <View android:layout_width="4dp" android:layout_height="22dp"
+                        android:background="#B8860B" android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📖 Cuento en Español"
+                        android:textColor="#B8860B" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Texto del cuento -->
+                <TextView
+                    android:id="@+id/textEspanol"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="En el resguardo de San José, una mujer nasa
+tenía muchísimas gallinas. Eran tantas que solo
+las alimentaba con desperdicios de cocina o con
+mexicano cocinado.
+\n\nLas pobres gallinas siempre quedaban con hambre,
+hasta que una de ellas decidió buscar comida fuera de
+casa. Caminó y caminó hasta llegar a una cañada; ahí
+se puso a escarbar con ganas, buscando los gusanitos
+que gustan de estos lugares. Pero no encontró ninguno
+ni nada parecido.
+\n\nMuy triste y ya casi a punto de devolverse, la Señora
+Gallina, que seguía escarbando, golpeó con su pico
+unos granitos amarillos. La gallinita, curiosa, se
+preguntó: «¿Serán de comer? ¡Voy a probar uno!».
+Y así lo hizo y sintió que eran tan ricos que se los tragó
+todos, menos uno.
+\n\nAl otro día, la garosa gallinita regresó por el último
+granito que había dejado, pero en vez del granito
+amarillo encontró una matica ya germinada. Al verla
+tan bonita, se dijo: «La cuidaré y así sabré qué resulta
+de esta matica». Y todos los días sacaba tiempo para
+ver su tesoro.
+\n\nUna tarde, el Señor Gallo, suspicaz por la Señora
+Gallina, decidió vigilarla y, en algún momento, con tono
+de sospecha, le preguntó: «¿Señora, por qué está
+saliendo todos los días a esta hora?». La Señora Gallina
+le respondió en voz muy baja: «Si se compromete a
+guardar un secreto, se lo diré». A lo que el Señor Gallo le
+respondió con altivez: «Mi pico será una tumba».
+\n\nAcomodando sus alitas, la Señora Gallina comenzó su
+historia: «Un día estaba muy hambrienta. Salí en busca
+de gusanitos y me encontré muchas pepitas amarillas.
+Me las comí con gusto y solo dejé una para el día
+siguiente. Al regresar encontré una matica muy
+hermosa y estirada. Y ahora salgo todos los días a
+cuidarla». El Señor Gallo dijo emocionado: «¡Increíble!
+¡Yo también la cuidaré!». «¡Aaah!, ¿sí?», preguntó
+sonriendo la Señora Gallina, «¡lo haremos hasta que la
+mata quede seca!».
+\n\nPasados varios días fueron a ver la mata y ya tenía tres
+mazorcas grandes llenas de los granos que ella antes
+había probado. La Señora Gallina dijo: «Esta será nuestra
+comida de aquí en adelante», y miró al Señor Gallo, quien
+en vez de responderle picoteaba feliz los granitos de
+maíz. Comió hasta quedar satisfecho. La Señora Gallina,
+después de un rato, le dijo al Señor Gallo, con tono dulce
+pero sabio: «No nos podemos comer todo, debemos
+sembrar unos granitos para que se alimenten nuestros
+hijos también!». Y así lo hicieron los dos.
+\n\nCuentan los abuelos que, desde ese
+momento, la comunidad nasa cuidó
+con el mismo cariño el cultivo de la
+Señora Gallina."
+                    android:textColor="#222222"
+                    android:textSize="17sp"
+                    android:lineSpacingExtra="7dp"
+                    android:textAlignment="textStart"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!--  CONTENIDO NASA YUWE -->
+    <ScrollView
+        android:id="@+id/contenidoNasa"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="14dp" android:paddingBottom="24dp">
+
+            <!-- Tarjeta con fondo semitransparente verde -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DD1B5E20"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="14dp" android:paddingBottom="16dp">
+
+                <!-- Encabezado de sección -->
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <View android:layout_width="4dp" android:layout_height="22dp"
+                        android:background="#A5D6A7" android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🌿 Kiwe Yuwe — Nasa Yuwe"
+                        android:textColor="#A5D6A7" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Texto del cuento -->
+                <TextView
+                    android:id="@+id/textNasaYuwe"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Sagse ҫxabte teeҫx nasa u´y ne u´pu´ jĩiҫxa´ meh
+sena kuh atalx ji´pune´. Txãzҫkwe pa´ka ksina ῦ´h
+peya ҫxaatxne´ puҫu ki´kin pethe patxҫxaa.
+\n\nAtalx nxuneta´ ew kuh nxu´na´ wẽe ҫehk neta
+nenxu´. Teeҫx atalxsa´ vxite ahne ῦ´ pakweya´ u´j,
+leҫxmee jxu u´ҫxane teeҫx kutx eh wala tasxte
+kuh, txtee nxu´ leҫxmeene´ kaspubya´ uwe kih
+weskwe ҫxapa u´wẽn suҫxa napa kih yuhpa
+uymene.
+\n\nAtalxyu´ nxuswete, ki´ sxawe´dyapa´nenxu´, napa
+ki´kin kaspubna u´sҫxa maz ҫxkitxne uyna kuh.
+Jxpa´yatx ũus yatxna´ u´sҫxa´ na´ji´kuka:
+«¡ῦ´nxisatxmay... teeҫx isat patx», txã´jinane´
+atalxnxu´ we´we´.
+\n\nTxa´we isaҫxanxu meh sena wẽttepa jiyune jĩiҫxa
+teeҫx nxinxkweҫxa nxunupne ῦ´. Vxite eente, ki´kin
+meh nxinxkwe pa´ka sxawe´dne, txã´wẽnnxu´
+teeҫx tasxkwe ҫxanxane´ buҫxana ῦ´ste u´y.
+Txã´we zxiҫxkwe u´yҫxanxu´, na´jik: naa tasxkwe´s
+jxpejxapath kih makh nxuna kãh. Enxisane´
+eenkwe ku´txiji´ pethe´guna fxi´ҫeya´.
+\n\nTeeҫx kusuҫte´, atalx piҫthe´yu´, atalx u´ya´s
+jxpa´yatxҫxa´ uu te´gya´ne´ uwe wẽt
+nenxuja´damenxu´, jxpa´yatxkwe atalx u´ya´s
+papejxne´: «kih nxuҫxa´ga enxisa na´wen
+nxuҫte´ҫxa´ kaseje´», atalx u´ynxu´ wehkweҫxane´
+we´wena´ pas.
+\n\nŨstecxaa jxawune´ga kimtxipa tasxmenega aҫnxu´
+ptasxin, txawẽmetenxu tasxmen. Atalx piҫthe´
+pasҫxa´, adxa´ yuwesa´ kiwe dxitena jxawuna´
+jinane´ pas. Jxuuku´takwetx phewu´na´, atalx u´ya´,
+txajx wejxa´s takhne´: Teeҫx eente´ meh
+wẽenenxuҫxa Ka´sejeth kih weskweҫxapa´
+pa´kweya´ jiҫxa nxinx ҫxkitxkweeҫxat ew kuh u´y,
+ew wẽt ῦ´ҫxa teeҫx nxinxkweҫxat vxiht
+kuskuste´we´sx. Vxite eente sxawẽ´dҫxa teeҫx
+tasxkwe´ҫxath jxu´jana´ u´ste u´y, txãapakat aҫx
+pkaҫxte eenxisat jxpe´jxa´ Ka´seje´. Atalx
+piçthẽ´nxu´, na´jik, «yuwe ewsa jxawna u´jukwe,
+ma´ҫxakwe yaҫkay ptasxmee, najuya´ja adxpa´
+jxpe´jen!». Txawẽ´ «ew nxunatx» ji´nane´ atalx
+u´ythẽ´nxu sxihkana´ pa´s: txa´wẽ nxuntkaw
+tasxkwe ew u´hdx nenxupkaҫx.
+\n\nKuh een skwenxite u´neta tasxa´s thẽ´gya txa´wẽna´
+tekh txmii kutxnxane´ ji´pu txakwetey nxinx ҫehksa
+txãajx ῦ´nxi´. Atalx u´ythẽ´nxu´ na´jik: «naajunxu´
+naa kwe´sx ῦ´ yuuna», atalx piҫthẽ´yu´
+paskaҫxtenxu´ txãayu´ ῦ´wa´ ῦusҫxane´ ji´phu jiҫxa´
+kutx nxinkweҫxatxne´ wẽt wẽt pxthẽthẽ´ txajunxu´
+ewne´txikh nenxu´. Atalx u´y wẽ´wẽҫxa´ na´jine, weh
+ҫxaҫxkwena´ wena´ atalx piҫthẽ´ja´s, ew yuwe
+nxusxakweyak jxukanxu u´wã ji´methaw, maz
+nxinxkweҫxapa´ uhwa ji´ptha´w kwe´sx
+luuҫxwe´sxpa´ ῦ´kan, txtey nxuneta txawe´sx e´zsay.
+\n\nYaҫkathẽwe´sxa na´jinatx pta´sxi txãa
+eenjuytxi nasawe´sxa yaynamu atalx
+fxiwa´s."
+                    android:textColor="#FFFF99"
+                    android:textSize="17sp"
+                    android:lineSpacingExtra="7dp"
+                    android:textAlignment="textStart"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
